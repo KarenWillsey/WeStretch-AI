@@ -56,3 +56,10 @@ Karen keeps this rule in `Team/CMO/Ready/website-repo/CLAUDE.md`'s
 Commands section (the checked-in file, since it travels with that repo),
 not here: see that file for the required `./build-deploy-hosting.sh`
 deploy command.
+
+## Ada and human side-stretch expansion (2026-10-10)
+
+- Karen approved the clothing logo appearance in her supplied September 27 image and asked to preserve it exactly. Preserve that image's original human and Ada pixels for framing edits; use canonical Ada references as identity checks.
+- Expanded candidate saved to `Review ToDo/2026-10-10_ada-human-side-stretch-expanded_v01.png`, 1647 x 1872. Added 401 pixels above, 235 on each side, and 134 below. Awaiting Karen's review, also recorded in root `WORK-TRACKER.md`.
+
+- 2026-11-19: Hero Photo Corrections (Male Actor 01 hero edits: black crew-neck tee, knee-length black shorts, fuller legs; approved and applied to website /review/ hero 2026-09-17) was not a skill-running project, so it moved out of `Ready/`. The three edited crops are now in `Image Catalogue/` as `actors-hero-{desktop,tablet,mobile}-edited.webp`; originals are the same names without `-edited`.

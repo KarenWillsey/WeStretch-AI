@@ -1,0 +1,381 @@
+<title>WeStretch Sales Playbook</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* Layout: one ranked list of collapsible cards; rank + one-line "why" always visible, detail hidden until opened. */
+:root{
+  --bg:#f5f7f8; --card:#ffffff; --fg:#14232b; --muted:#53666f; --line:#d9e1e5;
+  --accent:#0b7a75; --accent-soft:#dff1ef; --warn:#8a5a00; --warn-soft:#fbefd2; --code:#eef2f4;
+  --f-display:'Bricolage Grotesque','Segoe UI',sans-serif; --f-body:'Source Sans 3','Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0e1a1f; --card:#162a31; --fg:#e6eff2; --muted:#9bb0b8; --line:#27414a;
+  --accent:#4fd1c5; --accent-soft:#17403f; --warn:#f0c46a; --warn-soft:#3a2f12; --code:#0f2128; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1a1f; --card:#162a31; --fg:#e6eff2; --muted:#9bb0b8; --line:#27414a;
+  --accent:#4fd1c5; --accent-soft:#17403f; --warn:#f0c46a; --warn-soft:#3a2f12; --code:#0f2128; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.5;
+  padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+h1{font-family:var(--f-display);font-size:clamp(1.7rem,4vw,2.3rem);line-height:1.1;margin:0;text-wrap:balance}
+.lede{color:var(--muted);margin:0;max-width:65ch}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+button{font:inherit;font-weight:600;background:var(--accent);color:var(--bg);border:0;border-radius:6px;padding:8px 14px;cursor:pointer}
+button.alt{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+button.sm{padding:5px 10px;font-size:.85rem}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.note{background:var(--warn-soft);color:var(--fg);border-left:4px solid var(--warn);padding:10px 14px;border-radius:4px;font-size:.95rem}
+.tier{font-family:var(--f-display);font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:14px 0 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px}
+summary{list-style:none;cursor:pointer;padding:14px 16px;display:grid;grid-template-columns:auto 1fr auto;gap:4px 14px;align-items:start}
+summary::-webkit-details-marker{display:none}
+.rank{font-family:var(--f-display);font-weight:700;font-size:1.5rem;color:var(--accent);min-width:2ch;font-variant-numeric:tabular-nums}
+.ttl{font-family:var(--f-display);font-weight:600;font-size:1.1rem;min-width:0}
+.why{grid-column:2;color:var(--muted);min-width:0}
+.chev{grid-row:1;grid-column:3;color:var(--muted);transition:transform .15s}
+details[open]>summary .chev{transform:rotate(90deg)}
+.tags{grid-column:2;display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:.75rem;padding:2px 8px;border-radius:99px;background:var(--accent-soft);color:var(--accent);font-weight:600}
+.tag.t{background:var(--warn-soft);color:var(--warn)}
+.body{padding:2px 16px 16px 16px;border-top:1px solid var(--line)}
+.body h4{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:16px 0 4px}
+.body ol,.body ul{margin:0;padding-left:1.2rem}
+.body li{margin:4px 0}
+.src{margin:12px 0 0}
+.prompt{background:var(--code);border:1px solid var(--line);border-radius:6px;margin-top:6px}
+.prompt .ph{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:6px 10px;border-bottom:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+.prompt pre{margin:0;padding:10px 12px;white-space:pre-wrap;word-break:break-word;font:13px/1.5 ui-monospace,Consolas,monospace;max-height:26rem;overflow:auto}
+a{color:var(--accent)}
+footer{color:var(--muted);font-size:.85rem}
+@media (max-width:480px){summary{grid-template-columns:auto 1fr}.chev{display:none}}
+@media (prefers-reduced-motion:reduce){.chev{transition:none}}
+</style>
+
+<main>
+  <h1>WeStretch sales playbook, from Lazy Millionaire</h1>
+  <p class="lede">Ideas from Amie's Lazy Millionaire Substack (79 posts reviewed), ranked by how directly they can lift WeStretch app subscription sales. Open a card for her method in detail, the WeStretch version, and our own ready-to-paste prompts for the top five.</p>
+  <div class="note"><b>Internal use only.</b> Her method is summarised in my words from the full posts. Her prompts and article text are not copied here; use the "Read the original" link (needs her paid subscription). The prompts on this page are WeStretch originals, written against our voice and positioning files. Cards 6 to 14 are still based on headings or titles, as tagged.</div>
+  <div class="bar">
+    <button id="open-all" type="button">Expand all</button>
+    <button id="close-all" type="button" class="alt">Collapse all</button>
+  </div>
+
+  <p class="tier">Do first: closest to paid subscriptions</p>
+
+  <details><summary><span class="rank">1</span><span class="ttl">Free quiz funnel built with Claude</span><span class="chev">›</span>
+    <span class="why">A "what's getting in the way of your day?" quiz turns cold scrollers into email leads you can send to a free trial.</span>
+    <span class="tags"><span class="tag">Paid post</span><span class="tag">Read in full</span></span></summary>
+  <div class="body">
+    <p class="src"><a href="https://lazymillionaireofficial.substack.com/p/remember-buzzfeed-quizzes-heres-how" target="_blank" rel="noopener">Read the original</a> (Jun 1)</p>
+    <h4>Her method, in detail</h4><ul>
+      <li><b>Why a quiz:</b> people give an email to learn something about themselves faster than they download a free PDF. A result makes them feel understood, so the recommendation that follows lands.</li>
+      <li><b>Sorting:</b> every quiz taker lands in one of four "types", so each new subscriber is already labelled and you know what to say to them.</li>
+      <li><b>Setup:</b> install the Claude desktop app, use its Cowork mode, make a folder, and put a short "about my business" note in it (who you are, who you help, what you sell, your voice).</li>
+      <li><b>Build:</b> one long prompt asks Claude for 7 questions with 4 answers each, 4 result types, and a finished single-file web page. The email box sits between the last question and the result.</li>
+      <li><b>Capture:</b> she hosts the file free on Netlify. Netlify Forms collects the emails and which result each person got. You export a CSV and import it into your email platform.</li>
+      <li><b>Routing:</b> each result type gets its own link, so you can see which type clicked through. An optional tweak points each type to a different offer.</li>
+      <li><b>Spread:</b> bio link, email list, Substack. She ends with a quiz of her own as the example.</li></ul>
+    <h4>Where WeStretch can do better</h4><ul>
+      <li>Her results sell her own offers. Ours should end on one clear step: start the free routine in the app.</li>
+      <li>Type the quiz by situation (hips, back, shoulders, stiff start), not personality, so the follow-up emails can name a moment they will recognise.</li>
+      <li>Add a safety line and no medical claims. She has none; we need it.</li>
+      <li>Send each type a 3-email follow-up. She stops at the result page.</li></ul>
+    <h4>WeStretch prompt: build the quiz and its follow-up emails</h4>
+    <div class="prompt"><div class="ph"><span>Paste into Claude with voice.md, positioning.md and tokens.css attached</span><button class="sm" type="button" data-copy="p1">Copy</button></div>
+<pre id="p1">Read the attached WeStretch voice file, positioning file and brand tokens before writing anything. Follow them over any habit of your own.
+
+GOAL
+Build a lead-capture quiz for WeStretch, a stretching and mobility app. People answer questions, enter an email to see their result, then get pointed to start a free routine in the app. Audience: busy, active adults who have noticed their body getting in the way of a life that is still underway. Never write as if age is the problem.
+
+QUIZ
+1. Give me 5 title options. Each names an everyday moment, not a diagnosis (for example about getting out of the car or up off the floor). Recommend one.
+2. Write 7 questions about real moments: getting out of the car, getting up off the floor, checking a blind spot, lifting a bag into an overhead bin, sitting at a desk, a long flight, the day after a massage. Each has 4 answers, each mapped to one of 4 result types.
+3. Result types: Hips and lower body, Back and sitting, Shoulders and reach, Stiff first thing. Rename them if you find warmer names that still pass the voice rules.
+4. For each result write: a name, 3 sentences describing a moment they will recognise (a filmable moment, not "improved mobility"), one plain explanation of why it happens (too much sitting, too little movement, so muscles gradually tighten), a suggested first routine described in plain words using [ROUTINE NAME FROM APP], and one button linking to [APP STORE OR TRIAL LINK FOR THIS TYPE].
+5. Put one line on every result: if something hurts sharply or is new, check with a doctor or physio first.
+
+BUILD
+Make one self-contained quiz.html, phone first, using our brand tokens. Flow: intro screen, one question at a time with a progress bar, then an email screen that must be completed before the result shows (include a plain consent line), then the result. Add a hidden field that records the result type. Post the form to [FORM ENDPOINT FROM MAILCHIMP OR ACTIVECAMPAIGN] with JavaScript so the result appears without leaving the page. Add retake and share links.
+
+FOLLOW-UP EMAILS
+For each result type write 3 emails: day 0 (the result and the first routine), day 2 (explain the mechanism and show one movement), day 5 (a single clear step to start the free trial). Value framing only: what they keep and what is waiting for them, never what they missed. One call to action per email. Subject line and preview text for each.
+
+HARD RULES
+- No em dashes anywhere.
+- Say "physio-informed". Never say the app learns, watches or gets to know the user.
+- Avoid: workout, training, transformation, journey, unlock, crush, level up, get back on track, fall behind, and any age-labelling words.
+- No numbers, testimonials, results or guarantees unless I supply them. Do not invent proof.
+- Exclamation marks are rare. Contractions are good.
+- If you cannot make a sentence filmable, rewrite it.
+
+OUTPUT
+quiz.html, plus results-and-emails.md with all copy. Then list anything you had to guess so I can check it.</pre></div></div></details>
+
+  <details><summary><span class="rank">2</span><span class="ttl">Pre-sell a live challenge before building it</span><span class="chev">›</span>
+    <span class="why">The 28 Day Challenge can sell subscriptions up front, with one sales page and a minimum sign-up number set first.</span>
+    <span class="tags"><span class="tag">Paid post</span><span class="tag">Read in full</span></span></summary>
+  <div class="body">
+    <p class="src"><a href="https://lazymillionaireofficial.substack.com/p/online-courses-are-dead-heres-how" target="_blank" rel="noopener">Read the original</a> (Jul 27)</p>
+    <h4>Her method, in detail</h4><ul>
+      <li><b>Idea:</b> a challenge is a course packaged with a start date, an end date, a community and weekly live contact. People want to do the thing together, not alone.</li>
+      <li><b>Pre-sell:</b> build only a sales page that says what it is, what you walk away with, when it starts and ends, and the price. Pick a minimum sign-up number first. Promote for a short window. Hit the number, then build. Miss it, refund.</li>
+      <li><b>Results she reports:</b> a $297 offer, pre-sold, with $300K+ in sales, plus $13K from affiliates. These are her numbers, not ours.</li>
+      <li><b>Launch kit:</b> 7 emails, each with one angle: announcement, the opportunity, an explainer with a real reason for scarcity, a trend hook, a frank FAQ, a call for a stated number of people, and a short final-day note. Instagram feed posts and daily Stories carry the same link every time.</li>
+      <li><b>Affiliates:</b> past students and friends with trusted audiences get a link and a commission, plus a small promo kit of captions and graphics.</li>
+      <li><b>Structure:</b> mostly pre-recorded daily lessons, each with one small action, plus one live call a week (wins, then questions, then what's next) and a community space. Week 1 is quick wins.</li>
+      <li><b>Rerun:</b> everything built once is reused. A waitlist opens after the first round.</li></ul>
+    <h4>Where WeStretch can do better</h4><ul>
+      <li>The challenge price can include the app subscription, so every buyer is also a subscriber.</li>
+      <li>Add conversion moments to annual at day 7 and day 21, when people feel their progress.</li>
+      <li>Keep the scarcity honest (real dates, real threshold). Do not promise results, since we have no outcome data.</li></ul>
+    <h4>WeStretch prompt: the pre-sell launch kit</h4>
+    <div class="prompt"><div class="ph"><span>Paste into Claude with voice.md and positioning.md attached</span><button class="sm" type="button" data-copy="p2">Copy</button></div>
+<pre id="p2">Read the attached WeStretch voice and positioning files first and follow them.
+
+I am pre-selling the WeStretch 28 Day Challenge before building all of it. Details:
+- Name: [NAME]
+- Price: [PRICE] and what it includes (app subscription: [DETAILS])
+- Starts: [DATE]. Doors close: [DATE].
+- Minimum sign-ups needed to go ahead: [NUMBER]. If we miss it we refund everyone.
+- Format: [DAILY SHORT ROUTINE IN THE APP], one live group session a week, a community space.
+- Real facts I can use: [WHAT IS TRUE AND PROVABLE ONLY]
+
+Write:
+1. A sales page that answers exactly four questions in plain words: what is it, what will I be doing day to day, when does it start and end, what does it cost and how do I join. Add an honest "is this safe for me?" section that explains the physio-informed basis and advises checking with a doctor or physio if unsure.
+2. A 7-email sequence, one angle each: announcement, why sitting tightens muscles and why now, how the 28 days work for someone who has never done this, one real everyday moment the challenge protects, questions answered honestly (including that results are not guaranteed), a "we are looking for [NUMBER] people" note, final day (short, no new information). Subject line and preview text for each. One call to action per email.
+3. Four Instagram posts: announcement, why-now, a day-in-the-challenge, and an objection post ("I've tried stretching apps and stopped"). Hook, slide-by-slide or script copy, and caption for each.
+4. A 5-day Stories plan with 3 to 5 beats a day: talking points (not scripts), a question box, a proof moment from real sign-ups only, and honest countdown beats.
+5. Two messages for inside the challenge, day 7 and day 21, that remind people what they have built (streak, hold times, routines done) and offer the annual plan. Value framing only, never guilt.
+6. A short promo kit for affiliates and creators: 3 caption options, key dates, and the link placeholder.
+
+HARD RULES
+- No em dashes. Say "physio-informed". Never say the app learns or watches the user.
+- No invented testimonials, numbers, guarantees or urgency. Scarcity only from real dates and the real threshold.
+- Avoid: workout, transformation, journey, unlock, crush, level up, get back on track, fall behind.
+- Every sentence should be one a camera could film.
+At the end list everything you assumed so I can check it.</pre></div></div></details>
+
+  <details><summary><span class="rank">3</span><span class="ttl">Trial Reels: test 3-5 versions of each idea</span><span class="chev">›</span>
+    <span class="why">Shows each Reel to non-followers first, so we only push the winners that bring app installs.</span>
+    <span class="tags"><span class="tag">Paid post</span><span class="tag">Read in full</span></span></summary>
+  <div class="body">
+    <p class="src"><a href="https://lazymillionaireofficial.substack.com/p/how-i-gained-75k-instagram-followers" target="_blank" rel="noopener">Read the original</a> (Sep 30)</p>
+    <h4>Her method, in detail</h4><ul>
+      <li><b>Core idea:</b> keep the same video and change only the packaging. Post 3-5 versions as Trial Reels, which only reach people who do not follow you, then let the numbers pick the winner.</li>
+      <li><b>Workflow:</b> plan ideas with Claude, film and post everything on TikTok first as a free "pre-trial", export a clean version with no text and a version with TikTok-style text, then make more versions with Instagram text in the Edits app.</li>
+      <li><b>What she tests:</b> font style (TikTok vs Instagram), the written hook wording, the spoken hook in the first three seconds, and visual treatment (proof screenshots, polish level). Hook angles include result, contrarian, question and how-to.</li>
+      <li><b>Setup limits:</b> Trial Reels need a professional, public account and usually about 1,000 followers. Turn off auto-share to the feed and to other apps before posting.</li>
+      <li><b>Reading results:</b> check after about 24 hours. Compare versions with each other, not with someone else's numbers.</li>
+      <li><b>Winner:</b> leave it running as a trial, re-export the same video and post it to the main feed as a new Reel. Posting the same file twice to trials is not allowed, but trial to feed is fine.</li>
+      <li><b>Small habits:</b> captions on every version, trending audio turned very low, and in her tests casual videos beat polished ones.</li></ul>
+    <h4>Where WeStretch can do better</h4><ul>
+      <li>Change one thing per test and write the result down. Her fonts-and-hooks mix leaves some results unclear.</li>
+      <li>Judge winners by profile taps and installs, not only views and follows. Views do not pay the bills.</li>
+      <li>Our hooks must pass the filming test: a moment someone can picture.</li></ul>
+    <h4>WeStretch prompt: hook variants and a test log</h4>
+    <div class="prompt"><div class="ph"><span>Paste into Claude with voice.md attached</span><button class="sm" type="button" data-copy="p3">Copy</button></div>
+<pre id="p3">Read the attached WeStretch voice file and follow it. Social is the sharpest we get, but we still never oversell.
+
+I will give you one stretch video idea: [DESCRIBE THE STRETCH, THE EVERYDAY MOMENT IT HELPS WITH, AND WHAT IS ON SCREEN].
+
+1. Write 8 hook options for the same footage, two for each angle:
+   - Everyday moment ("getting out of the car without thinking about your hip")
+   - Plain mechanism (why sitting tightens muscles)
+   - Honest question the viewer answers in their head
+   - How-to ("one stretch for ...")
+   For each give: the on-screen text (max 8 words), the spoken first sentence (max 12 words), and the angle name. Every one must describe something a camera could film. No hype, no fitness-industry words.
+2. Pick 4 to test. Set them up so each test changes ONE thing only: pair A and B differ only in on-screen wording, pair C and D differ only in the spoken first line. Tell me which pairs answer which question.
+3. Write one caption (with native keywords someone would search, like "hip stretch for sitting all day") and one pinned comment that points to the free routine in the app. Link placeholder: [LINK].
+4. Give me a test log I can paste into a sheet with columns: date, idea, version, what changed, views at 24 hours, profile taps, link taps, new followers, installs if known, winner (yes/no), what we learned.
+5. Write the decision rule in plain words: how many views we wait for, and what counts as a win. A win is more profile taps and link taps per view, not just more views.
+6. After I paste results, tell me what the winner suggests about who the video is for, and propose the next test.
+
+HARD RULES
+- No em dashes. No guilt or "you're behind" language. No claims about outcomes or cures.
+- Do not say the app learns, watches or tracks the user. Say "physio-informed" if credibility is needed.
+- Avoid: workout, transformation, journey, unlock, crush, level up.</pre></div></div></details>
+
+  <details><summary><span class="rank">4</span><span class="ttl">AI audit of your Instagram account</span><span class="chev">›</span>
+    <span class="why">A fast, blunt list of what is stopping profile visitors from tapping the app link.</span>
+    <span class="tags"><span class="tag">Paid post</span><span class="tag">Read in full</span></span></summary>
+  <div class="body">
+    <p class="src"><a href="https://lazymillionaireofficial.substack.com/p/i-let-ai-roast-my-389k-instagram" target="_blank" rel="noopener">Read the original</a> (Apr 13)</p>
+    <h4>Her method, in detail</h4><ul>
+      <li><b>Why:</b> you are too close to your own account to see what confuses a stranger. An AI with no feelings reads it like a first-time visitor.</li>
+      <li><b>Setup:</b> Claude desktop app in Cowork mode, a workspace folder, and the Claude Chrome extension, with you logged into Instagram in Chrome. Permissions for the app to use the computer must be switched on.</li>
+      <li><b>Run:</b> start a background task that looks at the bio, profile photo, name, link, the last 12 posts, three recent captions, and highlight covers. It writes a report into your folder.</li>
+      <li><b>Sections of her audit:</b> bio clarity, grid message, hook strength, content mix, and the top five fixes for the week.</li>
+      <li><b>Follow-up:</b> ask the same chat to rewrite your bio, suggest post ideas to fill gaps, write hook options, and build a two-week content calendar.</li>
+      <li><b>Her action:</b> fix only the single biggest problem the same day.</li>
+      <li><b>Her finding:</b> a grid of lifestyle content with little teaching, and weak hooks.</li></ul>
+    <h4>Where WeStretch can do better</h4><ul>
+      <li>Audit three competitor accounts the same way, so we can see gaps and not only faults.</li>
+      <li>Score the path from profile to App Store (bio, link, pinned posts), since that is where subscriptions begin.</li>
+      <li>Keep it read-only. The task should never post, follow, like or message.</li></ul>
+    <h4>WeStretch prompt: account audit</h4>
+    <div class="prompt"><div class="ph"><span>Run with Claude in Chrome while logged into the account. Attach voice.md and positioning.md</span><button class="sm" type="button" data-copy="p4">Copy</button></div>
+<pre id="p4">Read the attached WeStretch voice and positioning files first.
+
+You are reviewing an Instagram account as a first-time visitor aged 50 to 65 who has just noticed a tight hip or shoulder and wants to know if this app can help.
+
+READ-ONLY: look, scroll and read only. Do not post, comment, like, follow, message, or change any setting.
+
+Account to review: [@HANDLE]. Then repeat the same review for these accounts for comparison: [COMPETITOR 1], [COMPETITOR 2], [COMPETITOR 3].
+
+Look at: bio and name field, profile photo, link in bio and where it leads, pinned posts, highlight covers, the last 12 posts as a grid, the first line of the last 10 captions, and the first 3 seconds of the last 5 Reels.
+
+Write a report with these sections:
+1. First five seconds: what a stranger believes this account is and who it is for. Quote the words they read.
+2. Bio and link: is it clear who we help, with what, and what to tap next? Rewrite the bio three ways in WeStretch voice.
+3. Hooks: quote each weak hook and say why. Apply the filming test: could a camera film this sentence? Mark each hook pass or fail.
+4. Content mix: percent of posts that show a real everyday moment, explain a mechanism, show a stretch, show the app, or sell. What is missing?
+5. Path to the app: count the taps from a Reel to the App Store page. List every point where someone could drop out.
+6. Voice check: list any phrase that breaks our voice file (banned words, hype, age-labelling, claims that the app learns the user, unprovable claims).
+7. Competitors: what each does better than us, and one thing we do that none of them can say (a physiotherapist decided the order).
+8. Top five fixes ranked by likely effect on app installs, each with effort (low, medium, high).
+
+Save the report as a document and give me the five fixes in chat. Do not invent numbers: if you cannot see something, say so.</pre></div></div></details>
+
+  <details><summary><span class="rank">5</span><span class="ttl">Score a Reel before posting</span><span class="chev">›</span>
+    <span class="why">Catches weak hooks, slow spots and risky claims before we spend filming time or ad money.</span>
+    <span class="tags"><span class="tag">Paid post</span><span class="tag">Read in full</span></span></summary>
+  <div class="body">
+    <p class="src"><a href="https://lazymillionaireofficial.substack.com/p/how-to-know-if-your-reel-will-go" target="_blank" rel="noopener">Read the original</a> (Nov 18)</p>
+    <h4>Her method, in detail</h4><ul>
+      <li><b>What it is:</b> a long prompt that asks Claude to create a reusable skill you call with a slash command, then attach a video.</li>
+      <li><b>Inputs:</b> you fill in your niche, audience, goal and on-camera style. It accepts a video, a script, on-screen text, a caption and any stats.</li>
+      <li><b>Scoring (100):</b> hook 25, retention 20, payoff 15, shareability 15, saveability 10, comment prompt and call to action 5, visual and audio quality 10.</li>
+      <li><b>Output:</b> a verdict with reasons, a timestamped table of where viewers are likely to drop off, five hook rewrites, prioritised fixes, a rewritten script, and ideas to adapt from other creators' videos.</li>
+      <li><b>Limits:</b> it cannot watch a link. It needs the file or a transcript. She lists troubleshooting for the skill not appearing.</li>
+      <li><b>Honest caveat from me:</b> the score is the AI's opinion, not a measurement of the algorithm.</li></ul>
+    <h4>Where WeStretch can do better</h4><ul>
+      <li>Add checks she does not have: voice rules, claims we cannot prove, and stretch-form safety flagged for physio review.</li>
+      <li>Judge shareability by one real picture: would someone send this to a friend who gets stiff after sitting?</li>
+      <li>Record each score next to the real result. After a month we will know how far to trust it.</li></ul>
+    <h4>WeStretch prompt: the pre-post check</h4>
+    <div class="prompt"><div class="ph"><span>Paste into Claude with voice.md and positioning.md attached, then add your video or script</span><button class="sm" type="button" data-copy="p5">Copy</button></div>
+<pre id="p5">Read the attached WeStretch voice and positioning files first. Then review the video, script or transcript I attach as a careful editor, before it is posted.
+
+If I only give a link, say you cannot watch links and ask for the file or transcript. If some information is missing, review what you have and say what is missing.
+
+Context: [PLATFORM], goal of this video: [more followers / profile taps / app installs / challenge sign-ups]. The audience is busy, active adults who have noticed their body getting in the way of their day.
+
+Give me, in this order:
+1. Score out of 100, with one sentence for each part: hook in the first 3 seconds (25), holding attention and pace (20), payoff (15), would someone send it to a friend who gets stiff after sitting (15), would someone save it to come back to (10), call to action toward the free routine in the app (5), picture, sound, captions and text (10). If I give real results, compare them with your prediction and explain the gap.
+2. Verdict: ready to post, fix first, or rework. Give the top three reasons.
+3. Timestamp table: time, what is happening, risk someone leaves (low, medium, high), fix.
+4. Voice check: list every phrase that breaks our voice file, such as hype, fitness-industry words, age-labelling, guilt, or any claim that the app learns or watches the user.
+5. Claims check: list every statement that needs proof we do not have, such as results, numbers, cures, or guarantees. Suggest a safer wording.
+6. Movement check: flag any stretch shown or described that a physiotherapist should confirm before posting (form, range, who it suits). Do not tell me it is safe or unsafe yourself.
+7. Five alternative hooks. Each is one filmable moment, with on-screen text, spoken line and angle. Mark the one to test first.
+8. Prioritised fixes, biggest effect first, and a rewritten version of the script with timestamps.
+
+Be direct. Do not soften the verdict. Do not use em dashes. Do not invent numbers or testimonials.</pre></div></div></details>
+
+  <p class="tier">Do next: more reach and more content</p>
+
+  <details><summary><span class="rank">6</span><span class="ttl">Claude as a social media manager</span><span class="chev">›</span>
+    <span class="why">A repeatable weekly posting plan cuts the time cost of growing WeStretch followers.</span>
+    <span class="tags"><span class="tag">Paid post</span><span class="tag">Outline read</span></span></summary>
+  <div class="body">
+    <p class="src"><a href="https://lazymillionaireofficial.substack.com/p/i-hit-466k-instagram-followers-without" target="_blank" rel="noopener">Read the original</a> (Sep 7)</p>
+    <h4>Her method</h4><ul>
+      <li>Install her Claude plugin, run the weekly routine, and follow her weekly challenge. Aim: about 100 new followers a month.</li></ul>
+    <h4>WeStretch version</h4><ul>
+      <li>Load our voice and positioning files so output sounds like WeStretch and avoids banned words. Add a weekly report of followers to trials.</li></ul></div></details>
+
+  <details><summary><span class="rank">7</span><span class="ttl">Turn old content into new posts</span><span class="chev">›</span>
+    <span class="why">We already have stretch videos and copy; this turns each one into several posts at almost no cost.</span>
+    <span class="tags"><span class="tag">Paid post</span><span class="tag">Outline read</span></span></summary>
+  <div class="body">
+    <p class="src"><a href="https://lazymillionaireofficial.substack.com/p/your-old-content-is-a-goldmine" target="_blank" rel="noopener">Read the original</a></p>
+    <h4>Her method</h4><ul>
+      <li>Set up Cowork, feed it one old piece (article, podcast, video), and get several new formats such as a carousel or a short series.</li></ul>
+    <h4>WeStretch version</h4><ul>
+      <li>One routine video becomes a Reel, a carousel, an email and a Story set. Log which formats led to installs.</li></ul></div></details>
+
+  <details><summary><span class="rank">8</span><span class="ttl">Grow on Instagram in 2026</span><span class="chev">›</span>
+    <span class="why">Her sourcing tips for fresh ideas can lift every Reel we make.</span>
+    <span class="tags"><span class="tag">Paid post</span><span class="tag">Partly read</span></span></summary>
+  <div class="body">
+    <p class="src"><a href="https://lazymillionaireofficial.substack.com/p/how-to-grow-on-instagram-in-2026" target="_blank" rel="noopener">Read the original</a></p>
+    <h4>Ideas seen in the outline</h4><ul>
+      <li>Stop scrolling Reels for inspiration. Scroll TikTok for ideas instead. More tips follow in the full post.</li></ul>
+    <h4>WeStretch version</h4><ul><li>A weekly 30-minute idea session on TikTok stretch and posture trends, then test in Trial Reels (card 3).</li></ul></div></details>
+
+  <details><summary><span class="rank">9</span><span class="ttl">Claude Design for carousels</span><span class="chev">›</span>
+    <span class="why">Saved, shareable carousels are cheap to make and good at explaining a stretch.</span>
+    <span class="tags"><span class="tag">Paid post</span><span class="tag">Outline read</span></span></summary>
+  <div class="body">
+    <p class="src"><a href="https://lazymillionaireofficial.substack.com/p/create-scroll-stopping-instagram" target="_blank" rel="noopener">Read the original</a> (Jul 6)</p>
+    <h4>Her method</h4><ul>
+      <li>Build a design system first (colors, fonts), feed it a post's text, and get finished carousel slides in minutes.</li></ul>
+    <h4>WeStretch version</h4><ul><li>Our brand tokens already exist; use them as the design system so slides match the app.</li></ul></div></details>
+
+  <details><summary><span class="rank">10</span><span class="ttl">Four ways to earn from every piece of content</span><span class="chev">›</span>
+    <span class="why">Affiliate links and a funnel to our app give each post a second job beyond views.</span>
+    <span class="tags"><span class="tag">Free post</span><span class="tag">Partly read</span></span></summary>
+  <div class="body">
+    <p class="src"><a href="https://lazymillionaireofficial.substack.com/p/4-ways-i-get-paid-for-every-substack" target="_blank" rel="noopener">Read the original</a></p>
+    <h4>Ideas seen in the outline</h4><ul>
+      <li>Paid subscriptions, affiliate links, brand sponsorships, and a funnel to your own offers.</li></ul>
+    <h4>WeStretch version</h4><ul><li>Start an affiliate or referral offer for fitness creators who already send us traffic. Card 2 describes her affiliate setup in more detail.</li></ul></div></details>
+
+  <p class="tier">Strategy and positioning: lower priority, still useful</p>
+
+  <details><summary><span class="rank">11</span><span class="ttl">Sell an opinion, post less, make each post a launch</span><span class="chev">›</span>
+    <span class="why">A clear point of view makes WeStretch stand out from generic stretching apps.</span>
+    <span class="tags"><span class="tag">Paid post</span><span class="tag">Outline read</span></span></summary>
+  <div class="body">
+    <p class="src"><a href="https://lazymillionaireofficial.substack.com/p/most-substack-advice-is-wrong-heres" target="_blank" rel="noopener">Read the original</a> (Oct 5)</p>
+    <h4>Her rules (Substack, but they travel)</h4><ul>
+      <li>Pick content pillars, not a niche. Sell your opinion, not information.</li>
+      <li>Treat every post like a launch; write the title last, then test it.</li>
+      <li>Post less, make each one great; promote like it is your job.</li>
+      <li>Turn one article into 2-3 Reels.</li></ul></div></details>
+
+  <details><summary><span class="rank">12</span><span class="ttl">Why trust-based brands win now</span><span class="chev">›</span>
+    <span class="why">Backs a founder-led, honest-claims approach for WeStretch.</span>
+    <span class="tags"><span class="tag">Free post</span><span class="tag">Partly read</span></span></summary>
+  <div class="body">
+    <p class="src"><a href="https://lazymillionaireofficial.substack.com/p/are-online-courses-a-scam" target="_blank" rel="noopener">Read the original</a></p>
+    <h4>Her reasons</h4><ul>
+      <li>People are tired of social media, and the world is overwhelmed, so simple wins.</li>
+      <li>AI killed generic information, so trusted personal brands matter more.</li></ul></div></details>
+
+  <details><summary><span class="rank">13</span><span class="ttl">Influencers moving to owned audiences</span><span class="chev">›</span>
+    <span class="why">Pushes us to grow an email list we own instead of relying only on Instagram.</span>
+    <span class="tags"><span class="tag">Paid post</span><span class="tag">Outline read</span></span></summary>
+  <div class="body">
+    <p class="src"><a href="https://lazymillionaireofficial.substack.com/p/why-every-influencer-you-follow-is" target="_blank" rel="noopener">Read the original</a> (Oct 12)</p>
+    <ul><li>Her seven reasons: the algorithm stopped paying, own your audience, stable affiliate home, recurring revenue, brands follow, calmer pace, long-form builds trust.</li>
+    <li>For WeStretch, the quiz funnel (card 1) is how we build that list.</li></ul></div></details>
+
+  <details><summary><span class="rank">14</span><span class="ttl">TikTok growth, Canva shortcuts, ChatGPT prompt pack, 7 Instagram hacks</span><span class="chev">›</span>
+    <span class="why">Likely tactical extras; I have not read them, so check before using.</span>
+    <span class="tags"><span class="tag t">Title only</span></span></summary>
+  <div class="body"><ul>
+    <li><a href="https://lazymillionaireofficial.substack.com/p/tiktok-growth-strategy-how-i-went" target="_blank" rel="noopener">TikTok Growth Strategy</a></li>
+    <li><a href="https://lazymillionaireofficial.substack.com/p/stop-fcking-around-in-canva-do-this" target="_blank" rel="noopener">Stop f*cking around in Canva + do this</a></li>
+    <li><a href="https://lazymillionaireofficial.substack.com/p/100-chatgpt-prompts-that-will-save" target="_blank" rel="noopener">100+ ChatGPT Prompts That Will Save You…</a></li>
+    <li><a href="https://lazymillionaireofficial.substack.com/p/7-instagram-hacks-that-feel-illegal" target="_blank" rel="noopener">7 Instagram Growth Hacks That Feel Illegal to Share</a></li>
+    <li>Next step: I read these four in full and promote the good ones.</li></ul></div></details>
+
+  <footer>Skipped as not relevant: finance and credit-card hacks, travel and lifestyle guides, money-mindset posts, and personal essays. Prompts above are written to be reviewed by a person before anything is published.</footer>
+</main>
+
+<script>
+(function(){
+  var all=function(){return document.querySelectorAll('details')};
+  document.getElementById('open-all').addEventListener('click',function(){all().forEach(function(d){d.open=true})});
+  document.getElementById('close-all').addEventListener('click',function(){all().forEach(function(d){d.open=false})});
+  document.querySelectorAll('button[data-copy]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var el=document.getElementById(b.getAttribute('data-copy'));
+      var done=function(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1500)};
+      var fallback=function(){var r=document.createRange();r.selectNodeContents(el);var s=window.getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, press Ctrl+C';};
+      try{navigator.clipboard.writeText(el.textContent).then(done,fallback)}catch(e){fallback()}
+    });
+  });
+})();
+</script>

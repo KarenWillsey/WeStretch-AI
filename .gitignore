@@ -112,3 +112,8 @@ node_modules/
 /.claude/skills/westretch-core/
 /.claude/skills/westretch-direct-response-marketing/
 /.claude/skills/westretch-radio-ads/
+
+# Reset Challenge Video Ads: large working media (proxies, renders, contact sheets)
+Team/CMO/In Progress/Reset Challenge Video Ads/Source Footage/
+Team/CMO/In Progress/Reset Challenge Video Ads/Output/*.mp4
+Team/CMO/In Progress/Reset Challenge Video Ads/work/

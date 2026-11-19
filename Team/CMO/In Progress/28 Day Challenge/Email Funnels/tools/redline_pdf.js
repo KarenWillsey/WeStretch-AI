@@ -330,8 +330,10 @@ function buildPdf(data, outPath, title, subtitle) {
     for (const email of data.emails || []) {
       drawText(doc, email.label || "", "EmailHeading");
 
-      drawText(doc, "Subject:", "MetaLabel");
-      renderPair(doc, email.subject_old ?? null, email.subject_new ?? null, "Body");
+      if ((email.subject_old ?? null) !== null || (email.subject_new ?? null) !== null) {
+        drawText(doc, "Subject:", "MetaLabel");
+        renderPair(doc, email.subject_old ?? null, email.subject_new ?? null, "Body");
+      }
 
       if ((email.preview_old ?? null) !== null || (email.preview_new ?? null) !== null) {
         drawText(doc, "Preview:", "MetaLabel");

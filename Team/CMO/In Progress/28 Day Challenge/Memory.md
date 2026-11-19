@@ -33,3 +33,24 @@ instead.
 Confirmation Page copy in this folder's Final Copy was not built into a real
 page this pass; treated as out of scope for the landing-page build task. See
 `WORK-TRACKER.md` and this folder's `CLAUDE.md` for the open item.
+
+## 2026-10-14: square ad with clear left background
+
+- Generated with built-in imagegen using the v4 square ad and canonical Female Actor 02 reference.
+- Candidate: `Team/CMO/Review ToDo/reset-challenge-radiant-clear-left-1254x1254.png`, verified 1254 x 1254.
+- Prompt: preserve actor identity, wardrobe, accessories, seated spinal twist, teal mat, original logo and exact ad copy. Add healthy radiant natural skin lighting, welcoming smile and kind eyes. Keep actor lower right in a bright airy room. Clear all plants and furniture from the top-left and left background.
+- Visually checked copy, logo, face, clothing, accessories, pose and clear left background. Awaiting Karen's review.
+
+### Head proportion revision (2026-10-14)
+
+- Karen flagged the first radiant candidate's oversized head.
+- Built-in imagegen edit used that candidate plus canonical Female Actor 02. Prompt: reduce entire head about 18 percent, anchor naturally at the neck, preserve identity, smile, pose, wardrobe, room, logo and exact copy.
+- Visually checked revised head/body proportions, neck transition, face, copy and composition. Revised candidate: `Team/CMO/Review ToDo/reset-challenge-radiant-clear-left-head-proportions-v2-1254x1254.png`. Awaiting Karen's review; supersedes the first radiant candidate.
+
+### Reference comparison and precision limit (2026-10-14)
+
+- Karen rejected v2 as too small and requested measured reference matching.
+- Manual visible landmark readings, approximate: canonical head including hair x184-279 (95px), outer shoulder/sleeve span x150-319 (169px), ratio 0.56. V2 head about207px, sleeve span about445px, ratio0.46. Target visible width about249px with shoulders unchanged.
+- These are image-plane comparisons, not exact anatomical ratios: cobra and seated twist have different perspective and shoulder rotation. Torso height is foreshortened differently and cannot be matched directly.
+- Two built-in imagegen edits did not meet the requested width, first about271px, next about205px. Neither saved to Review ToDo as a passing revision. V2 remains rejected, not approved.
+- Next step requires a precise measured pixel resize rather than another unconstrained generated scale edit. Awaiting Karen's authorization for that editing method.

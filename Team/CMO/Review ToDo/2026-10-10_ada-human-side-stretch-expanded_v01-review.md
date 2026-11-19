@@ -1,0 +1,20 @@
+# Ada and human: expanded side stretch
+
+- Status: awaiting Karen's review.
+- Image: [2026-10-10_ada-human-side-stretch-expanded_v01.png](2026-10-10_ada-human-side-stretch-expanded_v01.png).
+- Source: Karen's `ChatGPT Image Sep 27, 2026, 01_46_46 PM.png`, 1177 x 1337 pixels.
+- Output: 1647 x 1872 PNG.
+- Added space, rounded to whole pixels: top 401 pixels (30% of original height), left and right 235 pixels each (20% of original width each), bottom 134 pixels (10% of original height).
+- Applied `ada-character-image`; consulted `ada-stretching-phone-image` for identity, logo and revision discipline. Karen requested the existing room scene and CMO review folder.
+- Tool: built-in image_gen for background expansion and seam repair. System.Drawing for exact canvas sizing and restoring original human and Ada pixels with a background blend.
+- Validation: decoded PNG; verified dimensions; 745,903 fully protected source pixels unchanged, including face and clothing logo crops. Visually checked complete scene, faces, hands, shoes, clothing and branding against the target and Ada_1/Ada_front identity references.
+- The skill's Python checker could not run because Pillow is absent. Equivalent PNG decode, size and pixel checks passed using System.Drawing.
+- Background details were extended and blended. No claim of pixel-identical background.
+
+## Expansion prompt
+
+Use case: identity-preserve. Edit target: first provided file, the accepted photograph of a human woman and animated Ada stretching beside each other. Supporting identity anchors: Ada_1.png exact animated face and Ada_front.png body proportions, clothes and shoes only. Perform OUTPAINTING ONLY. Preserve the entire original 1177x1337 image region, especially the human and Ada, unchanged, without regenerating or altering either subject. Expand canvas to 1647x1872 pixels: add 235 pixels to LEFT, 235 to RIGHT (20% original width each), 401 pixels ABOVE (30% original height), and 134 pixels BELOW (10% original height). Place original intact at x235 y401. Only synthesize the new exterior bands, seamlessly continuing the same beige room wall, window and plants at left, shelving at right, warm wooden floor and natural light/shadows. Original scene must occupy 71.46% of new width and 71.42% of new height; do not zoom subjects, resize their anatomy or reframe original content. Generous new headroom. Keep human face, hair, hands, body, lilac shirt, grey leggings, white shoes, exact pose and expression unchanged. Keep Ada's existing approved face, green eyes, light brown side parted bob, stylized 3D identity, skin, body ratios, limb geometry, charcoal/red athletic outfit, shoes and pose unchanged. Absolutely preserve existing chest WESTRETCH single-line red/white lettering and leg WE-and-dots artwork precisely as visible in edit target; do not redraw, relabel, move, mirror, enlarge or change logos. Identity anchors confirm same Ada only, do not replace her pose or background with reference scene. No new people, text, phones, logos or objects. PNG, opaque background. Change only the new surrounding canvas.
+
+## Final background repair prompt
+
+Repair ONLY background compositing seams in this image. Keep exact overall image framing, same size and same placement, scale and appearances of both stretching subjects. This is an expanded canvas with the original center pasted back intact. Remove the visible rectangular edges in wall and floor, discontinuity in the left window and exercise ball and plants, and discontinuity of shelving on right. Seamlessly unify room background: one coherent window at left, one exercise ball on floor left, continuous plants, shelving at right, continuous wood floor and light. Do not change the human or animated Ada at all, no rescaling or moving them. Preserve faces, hairstyle, poses, hands, feet, clothing and existing chest and thigh logos. Preserve generous top/side/bottom padding as shown. Fill and blend the background around the original image only. No text or additional subjects. PNG.

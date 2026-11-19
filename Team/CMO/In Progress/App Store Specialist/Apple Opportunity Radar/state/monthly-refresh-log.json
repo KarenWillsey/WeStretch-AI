@@ -276,5 +276,81 @@
     "candidate_urls_found": [
       "No new candidates. Still awaiting human promotion: developer.apple.com/testflight/, /app-clips/, /news/, /app-store/promote/ (Search Ads); EU terms pages (support/apps-in-the-eu, support/dma-and-apps-in-the-eu) also untracked."
     ]
+  },
+  {
+    "run_at": "2026-11-01T07:00:00-07:00",
+    "run_type": "scheduled",
+    "urls_checked": [
+      {
+        "url": "https://developer.apple.com/app-store/product-page/",
+        "status": "ok",
+        "changed": false
+      },
+      {
+        "url": "https://developer.apple.com/app-store/ratings-and-reviews/",
+        "status": "ok",
+        "changed": false
+      },
+      {
+        "url": "https://developer.apple.com/app-store/custom-product-pages/",
+        "status": "ok",
+        "changed": false
+      },
+      {
+        "url": "https://developer.apple.com/app-store/product-page-optimization/",
+        "status": "ok",
+        "changed": false
+      },
+      {
+        "url": "https://developer.apple.com/app-store/in-app-events/",
+        "status": "ok",
+        "changed": false
+      },
+      {
+        "url": "https://developer.apple.com/app-store/subscriptions/",
+        "status": "ok",
+        "changed": false
+      },
+      {
+        "url": "https://developer.apple.com/app-store/small-business-program/",
+        "status": "ok",
+        "changed": false
+      },
+      {
+        "url": "https://developer.apple.com/videos/play/tech-talks/111433/",
+        "status": "ok",
+        "changed": false
+      },
+      {
+        "url": "https://developer.apple.com/app-store/user-privacy-and-data-use/",
+        "status": "ok",
+        "changed": false
+      },
+      {
+        "url": "https://developer.apple.com/support/offering-account-deletion-in-your-app/",
+        "status": "ok",
+        "changed": false
+      },
+      {
+        "url": "https://developer.apple.com/app-store/review/guidelines/",
+        "status": "ok",
+        "changed": false
+      },
+      {
+        "url": "https://developer.apple.com/distribute/app-review/",
+        "status": "ok",
+        "changed": false
+      },
+      {
+        "url": "https://developer.apple.com/app-store/getting-featured/",
+        "status": "ok",
+        "changed": false
+      }
+    ],
+    "changes_found": [],
+    "new_backlog_items": [],
+    "candidate_urls_found": [
+      "developer.apple.com/app-store-connect/release-notes (App Store Connect release notes; candidate, not yet tracked). Search shows ASC Update entries through 2026-10-20 and a 2026-07-15 note on a revised IAP/subscription submission process; worth a human look. Guidelines page: only first 100000 of 114428 chars read (revision date not seen). Still awaiting human promotion: /testflight/, /app-clips/, /news/, /app-store/promote/."
+    ]
   }
 ]

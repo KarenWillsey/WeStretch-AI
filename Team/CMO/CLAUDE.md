@@ -108,6 +108,8 @@ If `Ready/website-repo/` is empty, run `git submodule update --init
   - `Radio Specialist/Single Radio Ad Revision/`: revises/polishes one
     existing radio ad script for natural read-aloud delivery; has
     `CLAUDE.md` + `Memory.md`.
+- `Ready/Lazy Millionaire Suggestions/`: ranked playbook of ideas from the Lazy
+  Millionaire Substack with WeStretch prompts (HTML); has `CLAUDE.md` + `Memory.md`.
 - `Ready/website-repo/`: git submodule tracking the live WeStretch marketing
   site codebase (`git@github.com:WeBananas/westretch-website-astro.git`, an
   Astro app). This is real application code, not a planning doc, so it has
