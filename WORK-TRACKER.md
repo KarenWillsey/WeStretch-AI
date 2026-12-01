@@ -66,6 +66,11 @@ Daily brief ran this morning (2026-11-19). Improvements still open:
 - [ ] Decide whether to pay for a natural audio voice after a week of use. (2026-09-12)
 - [ ] Image generation: an old note says no image tool was connected. Actor images were made in October, so likely resolved. Confirm and close. (2026-09-10)
 
+## CEO Data Studio Dashboard (CEO, `Team/CEO/In Progress/CEO Data Studio Dashboard`)
+
+- [ ] Data Studio cannot connect to the MySQL database (error 5df47415). Recommended fix: programmer switches to the Cloud SQL connector (no firewall opening), see `HANDOVER.md`. Ask him if the DB is Cloud SQL. (2026-11-24)
+- [ ] Need table and column names for Campaign_Tbl, CM__Map_Tbl, Entry_Tbl, and confirmation that all 8 Apple numbers exist as daily rows. (2026-11-23)
+
 ## Personal and other
 
 - [ ] Yard Design: pick one of three parcel concepts. (`Team/CEO/_Personal/In Progress/Yard Design/`)

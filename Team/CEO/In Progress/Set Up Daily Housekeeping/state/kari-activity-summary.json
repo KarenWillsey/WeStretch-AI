@@ -1,20 +1,538 @@
 {
- "last_report_sent_at": "2026-11-19T11:01:36Z",
- "last_message_ids": [
-  "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAEKAAA4GEZ4wuTSTK2aQmrJgkxzAAo_fcEiAAA=",
-  "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAEKAAA4GEZ4wuTSTK2aQmrJgkxzAAuiXtdDAAA=",
-  "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAEKAAA4GEZ4wuTSTK2aQmrJgkxzAAuiXtdCAAA="
- ],
- "last_inbox_snapshot": [
-  {"id": "AQMkADJmMDk0OGNmLTA4OABiLTRiZjMtOGM0OS1jMjlkZjdjN2NkZTQARgAAA3MyqEmrmC5IqoRNAZntwsYHADgYRnjC5NJMrZpCasmCTHMAAAIBDQAAADgYRnjC5NJMrZpCasmCTHMAC6JeCgAAAQ==", "subject": "Suspiciously high activity", "sender": "no-reply@hubstaff.com"},
-  {"id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuiXgn-AAA=", "subject": "AppStance - Apple Ads Daily Summary - Nov 18, 2026 - We Bananas Software Inc.", "sender": "notifications@appstance.com"},
-  {"id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuiXgn_AAA=", "subject": "WordPress Site(s) were Updated", "sender": "wordpress@autoupdate.siteground.com"},
-  {"id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuiXgn9AAA=", "subject": "New TD Secure Message: Updates to your TD Aeroplan Credit Card", "sender": "noreply@td.com"},
-  {"id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuiXgn8AAA=", "subject": "Suspiciously high activity", "sender": "no-reply@hubstaff.com"},
-  {"id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuiXgn7AAA=", "subject": "Parent Travel Meeting Reminder", "sender": "logistics@gpboyschoir.org"},
-  {"id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuiXgn6AAA=", "subject": "Holiday Hypno Friends", "sender": "Mark@markofhypnosis.com"},
-  {"id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuiXgn5AAA=", "subject": "Your video has been viewed: Clarifying Utm, Qr, And Attribution Tracking", "sender": "info@e.atlassian.com"},
-  {"id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAo_feDxAAA=", "subject": "WeStretch - Web and App - Nov 19, 2026", "sender": "data-studio-noreply@google.com"},
-  {"id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAo_feDvAAA=", "subject": "WeStretch - Web and App - Nov 18, 2026", "sender": "data-studio-noreply@google.com"}
- ]
+    "last_report_sent_at": "2026-11-30T11:04:30Z",
+    "last_message_ids": [
+        "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAEKAAA4GEZ4wuTSTK2aQmrJgkxzAAusDpqWAAA="
+    ],
+    "last_inbox_snapshot": [
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAusDguPAAA=",
+            "subject": "Tasks summary for 11/30/2026",
+            "sender": "donotreply@managebuilding.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAusDguOAAA=",
+            "subject": "AppStance - Apple Ads Weekly Summary - Nov 23, 2026 to Nov 29, 2026 - We Bananas Software Inc.",
+            "sender": "notifications@appstance.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAusDguNAAA=",
+            "subject": "Invoice INV-025",
+            "sender": "noreply@wise.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAusDguMAAA=",
+            "subject": "Your Network Solutions Order is Confirmed",
+            "sender": "support@account.networksolutions.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAusDguLAAA=",
+            "subject": "AppStance - Apple Ads Daily Summary - Nov 29, 2026 - We Bananas Software Inc.",
+            "sender": "notifications@appstance.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAusDguKAAA=",
+            "subject": "Suspiciously high activity",
+            "sender": "no-reply@hubstaff.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAusDguJAAA=",
+            "subject": "Your payment method has expired",
+            "sender": "donotreply@fedex.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAur72ZOAAA=",
+            "subject": "Suspiciously high activity",
+            "sender": "no-reply@hubstaff.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAur72ZNAAA=",
+            "subject": "Suspiciously high activity",
+            "sender": "no-reply@hubstaff.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAur72ZMAAA=",
+            "subject": "Your payment has been processed for the invoice IN-009-538-183",
+            "sender": "no_reply@am.atlassian.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAur4V8OAAA=",
+            "subject": "Suspiciously high activity",
+            "sender": "no-reply@hubstaff.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSsAAA=",
+            "subject": "Receipt for subscription payment Nov 29, 2026",
+            "sender": "support+notifications@figma.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSrAAA=",
+            "subject": "TeamLinkt Registration",
+            "sender": "do-not-reply@teamlinkt.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSqAAA=",
+            "subject": "Important: Organization admin access is now assigned directly",
+            "sender": "noreply@po.atlassian.net"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSpAAA=",
+            "subject": "Thanks for your order",
+            "sender": "noreply@noreply.timhortons.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSnAAA=",
+            "subject": "1 new notification since 9:34 am (Nov 28, 2026)",
+            "sender": "noreply@skool.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSmAAA=",
+            "subject": "11 to decide, 0 to reply - Sun Nov 29",
+            "sender": "karen@kasa.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSlAAA=",
+            "subject": "AppStance - Apple Ads Daily Summary - Nov 28, 2026 - We Bananas Software Inc.",
+            "sender": "notifications@appstance.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSkAAA=",
+            "subject": "Your payment has been processed for the invoice IN-009-517-133",
+            "sender": "no_reply@am.atlassian.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSjAAA=",
+            "subject": "Electronic boarding pass - YYC-YQU (FFKRDP)",
+            "sender": "boardingpass@ebp.westjet.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSiAAA=",
+            "subject": "Electronic boarding pass - YMM-YYC (FFKRDP)",
+            "sender": "boardingpass@ebp.westjet.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSgAAA=",
+            "subject": "Complete Your Pre-training Checklist",
+            "sender": "info@atlasproject.org"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSfAAA=",
+            "subject": "Thanks for your order",
+            "sender": "noreply@noreply.timhortons.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSeAAA=",
+            "subject": "Travel Meeting Info",
+            "sender": "logistics@gpboyschoir.org"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSdAAA=",
+            "subject": "November 28 Choir Update",
+            "sender": "logistics@gpboyschoir.org"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomScAAA=",
+            "subject": "Accepted: Anna and Karen @ Weekly from 14:45 to 15:45 on Wednesday (CET) (Karen Willsey)",
+            "sender": "annbubl@gmail.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSbAAA=",
+            "subject": "10 to decide, 0 to reply - Sat Nov 28",
+            "sender": "karen@kasa.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSaAAA=",
+            "subject": "Tasks summary for 11/28/2026",
+            "sender": "donotreply@managebuilding.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSZAAA=",
+            "subject": "AppStance - Apple Ads Daily Summary - Nov 27, 2026 - We Bananas Software Inc.",
+            "sender": "notifications@appstance.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSYAAA=",
+            "subject": "Report Domain: kasa.ca Submitter: yahoo.com Report-ID: <1795737600.209435281515612796688975475841196784271>",
+            "sender": "noreply@dmarc.yahoo.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSXAAA=",
+            "subject": "Your Pay Statement is Available",
+            "sender": "no-reply@payworks.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WbDAAA=",
+            "subject": "Google Alert - Weekly Digest",
+            "sender": "googlealerts-noreply@google.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WbCAAA=",
+            "subject": "Google Alert - Weekly Digest",
+            "sender": "googlealerts-noreply@google.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WbBAAA=",
+            "subject": "ParkPMG Maintenance sent a message",
+            "sender": "no-reply@teams.mail.microsoft"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WbAAAA=",
+            "subject": "Hello / New BCFF Project",
+            "sender": "scard@bearcreekfolkfest.org"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9Wa-AAA=",
+            "subject": "Your users have not joined your team yet",
+            "sender": "noreply@adobe.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9Wa_AAA=",
+            "subject": "Thanks for your order",
+            "sender": "noreply@noreply.timhortons.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9Wa9AAA=",
+            "subject": "Thanks for your order",
+            "sender": "noreply@noreply.timhortons.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9Wa8AAA=",
+            "subject": "RE: Formal Access to Information Request – Foundation Correspondence, Legal Costs and Authorization Records",
+            "sender": "inquiry@gpcsd.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9Wa7AAA=",
+            "subject": "Fwd: Purchase Confirmation: Your SSA 3A Boys Volleyball Provincials I IN-PERSON I Tournament Pass is Ready",
+            "sender": "sabrinawillsey@gmail.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9Wa6AAA=",
+            "subject": "ParkPMG Maintenance sent a message",
+            "sender": "no-reply@teams.mail.microsoft"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9Wa5AAA=",
+            "subject": "A payment approval request has been sent",
+            "sender": "donotreply@managebuilding.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9Wa4AAA=",
+            "subject": "A payment approval request has been sent",
+            "sender": "donotreply@managebuilding.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9Wa3AAA=",
+            "subject": "A payment approval request has been sent",
+            "sender": "donotreply@managebuilding.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9Wa2AAA=",
+            "subject": "A payment approval request has been sent",
+            "sender": "donotreply@managebuilding.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9Wa1AAA=",
+            "subject": "A payment approval request has been sent",
+            "sender": "donotreply@managebuilding.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9Wa0AAA=",
+            "subject": "A payment approval request has been sent",
+            "sender": "donotreply@managebuilding.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WazAAA=",
+            "subject": "A payment approval request has been sent",
+            "sender": "donotreply@managebuilding.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WayAAA=",
+            "subject": "A payment approval request has been sent",
+            "sender": "donotreply@managebuilding.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WaxAAA=",
+            "subject": "A payment approval request has been sent",
+            "sender": "donotreply@managebuilding.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WawAAA=",
+            "subject": "A payment approval request has been sent",
+            "sender": "donotreply@managebuilding.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WavAAA=",
+            "subject": "A payment approval request has been sent",
+            "sender": "donotreply@managebuilding.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WauAAA=",
+            "subject": "A payment approval request has been sent",
+            "sender": "donotreply@managebuilding.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WatAAA=",
+            "subject": "A payment approval request has been sent",
+            "sender": "donotreply@managebuilding.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WasAAA=",
+            "subject": "A payment approval request has been sent",
+            "sender": "donotreply@managebuilding.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WarAAA=",
+            "subject": "A payment approval request has been sent",
+            "sender": "donotreply@managebuilding.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WaqAAA=",
+            "subject": "A payment approval request has been sent",
+            "sender": "donotreply@managebuilding.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WapAAA=",
+            "subject": "A payment approval request has been sent",
+            "sender": "donotreply@managebuilding.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WaoAAA=",
+            "subject": "Maintenance  Tech sent a message",
+            "sender": "no-reply@teams.mail.microsoft"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WanAAA=",
+            "subject": "Approaching Credit Limit",
+            "sender": "rbcroyalbankalerts@alerts.rbc.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WamAAA=",
+            "subject": "Ivy Caldwell posted \"Read this before you buy anything today. Something's coming Monday.\"",
+            "sender": "noreply@skool.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WalAAA=",
+            "subject": "ParkPMG Maintenance sent a message",
+            "sender": "no-reply@teams.mail.microsoft"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WakAAA=",
+            "subject": "RE: Policy Summary - Kevin & Karen Willsey",
+            "sender": "rob@neilandassociates.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WajAAA=",
+            "subject": "214 Place, 214 PLACE WEEKLY E-MAIL ALARM TEST: RESET",
+            "sender": "servallmechservices@gmail.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WaiAAA=",
+            "subject": "214 Place, 214 PLACE WEEKLY E-MAIL ALARM TEST: ALARM",
+            "sender": "servallmechservices@gmail.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WahAAA=",
+            "subject": "Debbie Allard sent a message",
+            "sender": "no-reply@teams.mail.microsoft"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WagAAA=",
+            "subject": "Nordic Court, NORDIC COURT WEEKLY E-MAIL ALARM TEST: RESET",
+            "sender": "servallmechservices@gmail.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WafAAA=",
+            "subject": "Nordic Court, NORDIC COURT WEEKLY E-MAIL ALARM TEST: ALARM",
+            "sender": "servallmechservices@gmail.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WaeAAA=",
+            "subject": "RE: Vacation money. [C]",
+            "sender": "Kelly.Jarego@td.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WadAAA=",
+            "subject": "Recap: WS Daily Standup - November 27, 2026",
+            "sender": "info@e.atlassian.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WacAAA=",
+            "subject": "Leanne MacKinnon sent a message",
+            "sender": "no-reply@teams.mail.microsoft"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WabAAA=",
+            "subject": "Karen's Loom Notetaker has joined your meeting - WS Daily Standup",
+            "sender": "no-reply@zoom.us"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WaZAAA=",
+            "subject": "Weekly digest for Fri, Nov 20 2026",
+            "sender": "noreply@skool.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WaYAAA=",
+            "subject": "7 to decide, 0 to reply - Fri Nov 27",
+            "sender": "karen@kasa.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WaWAAA=",
+            "subject": "AppStance - Apple Ads Daily Summary - Nov 26, 2026 - We Bananas Software Inc.",
+            "sender": "notifications@appstance.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WaVAAA=",
+            "subject": "Report Domain: kasa.ca Submitter: yahoo.com Report-ID: <1795651200.306083332271113656963583045912384816307>",
+            "sender": "noreply@dmarc.yahoo.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsbAAA=",
+            "subject": "Phishing:ad5cb0fe-9e0a-4a8c-1be6-08df4c0b7759|email@parkproperty.wjstage.net|(Contact Form - \"Park Property Management Website\") 11/26/2026 22:31:20",
+            "sender": "info@parkpmg.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsaAAA=",
+            "subject": "ParkPMG Maintenance sent 2 messages to your chat",
+            "sender": "no-reply@teams.mail.microsoft"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsZAAA=",
+            "subject": "Your package has been successfully delivered",
+            "sender": "noreply@uniuni.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsYAAA=",
+            "subject": "Your parcel has been delivered",
+            "sender": "noreply@uniuni.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsXAAA=",
+            "subject": "Olympia Trust Company Fee Schedule Update – Effective January 1, 2027",
+            "sender": "myaccount@olympiatrust.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsWAAA=",
+            "subject": "Re: GPCSD - Board, Foundation and mudslinging",
+            "sender": "mccool.beverly@gmail.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsVAAA=",
+            "subject": "ParkPMG Maintenance sent a message",
+            "sender": "no-reply@teams.mail.microsoft"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsTAAA=",
+            "subject": "Phishing:a186abcb-e32c-45c2-9859-08df4bdf316c|admin@sentinelmfg.org|() 11/26/2026 17:04:28",
+            "sender": "info@parkpmg.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsPAAA=",
+            "subject": "Phishing:97e18047-ee87-41e2-c9ca-08df4bd4fb07|admin@thegardenflame.com|() 11/26/2026 15:54:14",
+            "sender": "info@parkpmg.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsNAAA=",
+            "subject": "Taylor new look",
+            "sender": "Rhonda.Side@sidemanagement.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsMAAA=",
+            "subject": "Re: Taylor Estates Ltd. - Year end",
+            "sender": "kevin@kasa.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsLAAA=",
+            "subject": "Re: Taylor Estates Ltd. - Year end",
+            "sender": "megan.skinner@sidemanagement.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsIAAA=",
+            "subject": "5 to decide, 0 to reply - Thu Nov 26",
+            "sender": "karen@kasa.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsFAAA=",
+            "subject": "AppStance - Apple Ads Daily Summary - Nov 25, 2026 - We Bananas Software Inc.",
+            "sender": "notifications@appstance.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsCAAA=",
+            "subject": "Fw: New Vocal Recording for Men (non-midi) GLORIA! GLORIA!",
+            "sender": "logistics@gpboyschoir.org"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupR_pcAAA=",
+            "subject": "Re: Taylor Estates Ltd. - Year end",
+            "sender": "kevin@kasa.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupR_pbAAA=",
+            "subject": "Nov 25 Homework",
+            "sender": "logistics@gpboyschoir.org"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0oBAAA=",
+            "subject": "Fw: Taylor Estates Ltd. - Year end",
+            "sender": "megan.skinner@sidemanagement.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0n9AAA=",
+            "subject": "Nov 30-Dec 12 Schedule",
+            "sender": "logistics@gpboyschoir.org"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0n7AAA=",
+            "subject": "Fw: Congratulations, Linda! You Won $100! 🎉",
+            "sender": "kari@kasa.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0n6AAA=",
+            "subject": "Nordic",
+            "sender": "Rhonda.Side@sidemanagement.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0n3AAA=",
+            "subject": "PPMG ",
+            "sender": "Rhonda.Side@sidemanagement.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0nvAAA=",
+            "subject": "RE: WeStretch ads",
+            "sender": "Scott.Maitland@pattisonmedia.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0nlAAA=",
+            "subject": "3 to decide, 0 to reply - Wed Nov 25",
+            "sender": "karen@kasa.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0nsAAA=",
+            "subject": "Responsive Sizing ",
+            "sender": "Dayna.Venditello@pattisonmedia.com"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0nWAAA=",
+            "subject": "Parent Travel meeting reminder",
+            "sender": "logistics@gpboyschoir.org"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0nTAAA=",
+            "subject": "Fw: Nordic Court | 10014-99 Street, Grande Prairie, AB",
+            "sender": "kevin@parkpmg.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0nJAAA=",
+            "subject": "Call to Action",
+            "sender": "ErinEngelbert@gpcsd.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAulppA-AAA=",
+            "subject": "RE: Request for Immediate Board Action",
+            "sender": "MichelleBoisvert@gpcsd.ca"
+        },
+        {
+            "id": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAo_feDyAAA=",
+            "subject": "WeStretch - Web and App - Nov 20, 2026",
+            "sender": "data-studio-noreply@google.com"
+        }
+    ]
 }

@@ -20,6 +20,7 @@ role-specific review/planning skills the other 10 C-suite folders produce.
   - `Niche Dashboard/`
 - `In Progress/`: active initiatives, each with its own `CLAUDE.md` + `Memory.md`:
   - `Set Up Daily Housekeeping/`: the daily brief automation (Outlook + Asana + Jira).
+  - `CEO Data Studio Dashboard/`: Karen's own Data Studio view of Apple/Google/web numbers. Start with `HANDOVER.md`.
 - `Ready/`: finished/decided initiatives, kept for reference. Empty for now.
 
 Give each `Ideas/` concept a `CLAUDE.md` + `Memory.md` pair once it moves into

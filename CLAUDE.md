@@ -20,6 +20,8 @@ same session, in addition to noting it in that project's own `Memory.md`,
 not instead of. **Never add items from `Ideas/` folders**, not active
 work yet; surface those separately, only when asked to find new work.
 
+**Keep it short (rewritten 2026-11-19).** `WORK-TRACKER.md` holds one line per real decision or blocker, grouped by project, about 8 lines per project at most. No run logs, no completed entries, no build narration; those go in the project's `Memory.md`. Delete a line when it is resolved. Old history is in `Archive/`.
+
 **Editing a project's own open-item file (`USER_TODO.md`, `Backlog.md`, or
 similar) is not sufficient on its own.** If you resolve, add, or change an
 item there, update `WORK-TRACKER.md` to match in that same turn; treat
