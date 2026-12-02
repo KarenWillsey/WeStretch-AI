@@ -1,2387 +1,1824 @@
 {
- "date": "2026-11-30",
- "generated_at": "2026-11-30T11:10:25.264Z",
- "items": [
-  {
-   "id": "q1",
-   "section": "COULDN'T CHECK",
-   "line": "**Attachments** - none opened, incl. XGameDev INV-025 PDF.",
-   "name": "Attachments",
-   "detail_bullets": [
-    "Attachments: none opened (INV-025 PDF, Atlassian invoice PDFs, choir PDFs, BCFF info sheet, Pattison sizing PDF, Rhonda's Nordic attachment, DMARC reports, Data Studio PDFs)."
-   ],
-   "source": "email",
-   "ref": null,
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q2",
-   "section": "COULDN'T CHECK",
-   "line": "**Amounts** - Buildium, RBC, Hudl, TeamLinkt not read.",
-   "name": "Amounts",
-   "detail_bullets": [
-    "Amounts not read: the 17 Buildium EFT approvals, the RBC credit card alert, Sabrina's Hudl pass, and the TeamLinkt registration fee (not stated in the email)."
-   ],
-   "source": "email",
-   "ref": null,
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q3",
-   "section": "COULDN'T CHECK",
-   "line": "**Asana activity** - comments and priority not checked.",
-   "name": "Asana activity",
-   "detail_bullets": [
-    "Per-task comment/activity check not run; the 'no activity for several days' flag was not evaluated because no per-task stories were pulled.",
-    "Task priority field not checked; no priority data was requested in this pull."
-   ],
-   "source": "asana",
-   "ref": null,
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q4",
-   "section": "DECIDE",
-   "line": "**Scott at Pattison** - pick December radio ads, Dec starts tomorrow.",
-   "name": "Scott at Pattison",
-   "detail_bullets": [
-    "Needs your call on December radio: keep the current rotation (Stiffness daily, Not Alone on weekends), bring back last December's or the Winter ads, or make new ones. December starts tomorrow. Sent Nov 25.",
-    "Sender: Scott Maitland <Scott.Maitland@pattisonmedia.com>, subject 'RE: WeStretch ads'. No draft created."
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0nvAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "decide",
-    "draft"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q5",
-   "section": "DECIDE",
-   "line": "**Buildium** - approve 17 payments from Elena.",
-   "name": "Buildium",
-   "detail_bullets": [
-    "Nov 27: Elena Mon asked for approval of 17 EFT payments",
-    "From the Operating Account",
-    "Approve them in Buildium, not by email",
-    "Amounts not read",
-    "Refs: up9Wa5AAA= to up9WapAAA= (17 ids)"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9Wa5AAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "approve in Buildium"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q6",
-   "section": "DECIDE",
-   "line": "**GPCSD Inquiry Desk** - $25 fee in person, or push back.",
-   "name": "GPCSD Inquiry Desk",
-   "detail_bullets": [
-    "The request won't start until the $25 initial fee is paid at the Catholic Education Centre front desk. Needs your call: pay in person, or push back.",
-    "Sender: inquiry <inquiry@gpcsd.ca>, subject 'RE: Formal Access to Information Request – Foundation Correspondence, Legal Costs and Authorization Records'. No draft created."
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9Wa8AAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "decide",
-    "draft"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q7",
-   "section": "DECIDE",
-   "line": "**Rob Neil** - pick a time this week with Kevin.",
-   "name": "Rob Neil",
-   "detail_bullets": [
-    "Rob asks Kevin for a time to meet this week. Needs a time from you and Kevin.",
-    "Sender: Rob Neil <rob@neilandassociates.ca>, subject 'RE: Policy Summary - Kevin & Karen Willsey'. No draft created."
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WakAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "decide",
-    "draft"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q8",
-   "section": "DECIDE",
-   "line": "**Beverly McCool** - did GPCSD file its defence? She can check.",
-   "name": "Beverly McCool",
-   "detail_bullets": [
-    "Asks if you checked whether GPCSD filed a statement of defence to the counterclaim (20 days from end of Aug). If not, she will look it up and send you a copy. Only you know the answer.",
-    "Sender: Beverly McCool <mccool.beverly@gmail.com>, subject 'Re: GPCSD - Board, Foundation and mudslinging'. No draft created."
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsWAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "decide",
-    "draft"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q9",
-   "section": "DECIDE",
-   "line": "**Dayna at Pattison** - talking points for Tyler's hot sheet.",
-   "name": "Dayna at Pattison",
-   "detail_bullets": [
-    "Needs your talking points for Tyler's hot sheet. Sizing PDF attached, not opened. Sent Nov 24.",
-    "Sender: Dayna Venditello <Dayna.Venditello@pattisonmedia.com>, subject 'Responsive Sizing'. No draft created."
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0nsAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "decide",
-    "draft"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q10",
-   "section": "DECIDE",
-   "line": "**Boys' Choir** - fill in the travel survey for the trip.",
-   "name": "Boys' Choir",
-   "detail_bullets": [
-    "Travel Meeting Info (Nov 28): proposed trip, not confirmed; review PDFs and fill in the travel survey",
-    "Sender: Crystal Ibach <logistics@gpboyschoir.org>. Needs your family's answer via the survey, not an email reply."
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSeAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "decide"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q11",
-   "section": "DECIDE",
-   "line": "**TeamLinkt** - Max registered 18U, pay if not paid.",
-   "name": "TeamLinkt",
-   "detail_bullets": [
-    "Nov 29: Max registered for 2026-27 season, 18U SPVC Blizzard Boys",
-    "Says to submit payment if not already paid",
-    "No amount shown in the email",
-    "Sender: South Peace Volleyball Club via TeamLinkt, subject 'TeamLinkt Registration'."
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSrAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "decide"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q12",
-   "section": "DECIDE",
-   "line": "**Sarah Card** - folk fest tent campaign: support or decline.",
-   "name": "Sarah Card",
-   "detail_bullets": [
-    "Bear Creek Folk Fest fundraising ask. Needs your call: support, pass it on, or decline. Info sheet attached, not opened. Sent Nov 27.",
-    "Sender: Sarah Card <scard@bearcreekfolkfest.org>, subject 'Hello / New BCFF Project'. No draft created."
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WbAAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "decide",
-    "draft"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q13",
-   "section": "DECIDE",
-   "line": "**St. Joseph** - Dry Grad volunteers, June 3 2027.",
-   "name": "St. Joseph",
-   "detail_bullets": [
-    "Dry Grad for the class of 2027 on June 3 2027, 6:30-10pm. Needs 5-7 parent volunteers. Your call.",
-    "Sender: St. Joseph (ErinEngelbert@gpcsd.ca), subject 'Call to Action'. No draft created."
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0nJAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "decide",
-    "draft"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q14",
-   "section": "DECIDE",
-   "line": "**Michelle Boisvert** - no litigation news. Follow up or rest.",
-   "name": "Michelle Boisvert",
-   "detail_bullets": [
-    "Nov 20 board chair reply: no recent litigation updates, hopes it resolves quickly",
-    "Your call: follow up or let it rest",
-    "Subject 'RE: Request for Immediate Board Action'."
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAulppA-AAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "decide",
-    "draft"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q15",
-   "section": "DECIDE",
-   "line": "**Taylor Estates** - optional, year end questions for Megan.",
-   "name": "Taylor Estates",
-   "detail_bullets": [
-    "Nov 25: Megan sent the draft year-end (taxes paid 2 months after year end) and asked for questions",
-    "Kevin has no questions and asked about cash given phase 4 starts in 2027",
-    "Cash $2.185M as of Nov 25; 3rd FY27 sale closing Nov 27",
-    "Bank reconciled to October; cost of sales not booked yet; internal statements to follow",
-    "Kevin thanked Megan Nov 26. Reply only if you have questions",
-    "Refs: uoR0oBAAA=, upR_pcAAA=, upTjsLAAA=, upTjsMAAA="
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsLAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "decide",
-    "draft"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q16",
-   "section": "DATED",
-   "line": "**XGameDev INV-024** - 5,712 AUD due today (carried, unconfirmed).",
-   "name": "XGameDev INV-024",
-   "detail_bullets": [
-    "XGameDev via Wise INV-024: 5,712 AUD due Nov 30 (40 x MJL-WeStretch App Development at 1,836 AUD). Carried from a previous brief, not reconfirmed today."
-   ],
-   "source": "carried",
-   "ref": null,
-   "draft_id": null,
-   "suggested_actions": [
-    "pay",
-    "check"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q17",
-   "section": "DATED",
-   "line": "**GP Acupuncture** - moved to Tue Dec 1, 4:30pm.",
-   "name": "GP Acupuncture",
-   "detail_bullets": [
-    "Subject 'Upcoming Appointment Has Changed / New sign-in (2)', sender GP Acupuncture (Jane).",
-    "Acupuncture moved to Tue Dec 1, 4:30pm MDT; sign-in notice Nov 25",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: Upcoming Appointment Has Changed",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge",
-    "file to Inbox"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q18",
-   "section": "DATED",
-   "line": "**Claude sign-in** - ends Dec 1-4, re-login (carried, unconfirmed).",
-   "name": "Claude sign-in",
-   "detail_bullets": [
-    "Earlier runs' CLI output warned: this sign-in ends between 2026-12-01 and 2026-12-04. Run claude auth login before then, or use claude setup-token for unattended jobs. Expired auth is the main way this brief silently fails. Carried from a previous brief, not reconfirmed today."
-   ],
-   "source": "carried",
-   "ref": null,
-   "draft_id": null,
-   "suggested_actions": [
-    "do it"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q19",
-   "section": "DATED",
-   "line": "**Chamber AGM** - Thu Dec 3, doors 5pm, Holiday Inn.",
-   "name": "Chamber AGM",
-   "detail_bullets": [
-    "Subject 'LAST CALL for AGM / 2026 Chamber Member Survey (2)', sender GP Chamber.",
-    "AGM Thu Dec 3, Holiday Inn & Suites, doors 5pm; member survey",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: LAST CALL for AGM",
-   "draft_id": null,
-   "suggested_actions": [
-    "register",
-    "skip"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q20",
-   "section": "DATED",
-   "line": "**Secret Santa** - gift exchange around Dec 5.",
-   "name": "Secret Santa",
-   "detail_bullets": [
-    "Subject 'Karen, your gift exchange is in 10 days', sender Drawnames.",
-    "Secret Santa around Dec 5",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: Karen, your gift exchange is in 10 days",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q21",
-   "section": "DATED",
-   "line": "**XGameDev INV-025** - new, 5,712 AUD due Dec 7.",
-   "name": "XGameDev INV-025",
-   "detail_bullets": [
-    "NEW Nov 30: 5,712 AUD, due Dec 7 2026",
-    "For We Bananas Software Inc",
-    "40 x MJL-WeStretch App Development: 1,836 AUD",
-    "40 x JJL-WeStretch App Development: 3,876 AUD",
-    "Taxes 0 AUD; INV-025.pdf attached",
-    "Sender: XGameDev Pty Ltd via Wise <noreply@wise.com>, subject 'Invoice INV-025'."
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAusDguNAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "pay"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q22",
-   "section": "DATED",
-   "line": "**Propertyware** - two-step sign-in starts Dec 7.",
-   "name": "Propertyware",
-   "detail_bullets": [
-    "Subject 'Your Propertyware account is getting stronger security', sender Propertyware.",
-    "MFA turns on Dec 7 and can't be turned off",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: Your Propertyware account is getting stronger security",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q23",
-   "section": "DATED",
-   "line": "**Upwork** - update Visa 8282 by Dec 27 (carried, unconfirmed).",
-   "name": "Upwork",
-   "detail_bullets": [
-    "Upwork: Visa 8282 expiring, update by Dec 27. Carried from a previous brief, not reconfirmed today."
-   ],
-   "source": "carried",
-   "ref": null,
-   "draft_id": null,
-   "suggested_actions": [
-    "do it"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q24",
-   "section": "DATED",
-   "line": "**Olympia Trust** - fee goes to $180 Jan 1, nothing to do.",
-   "name": "Olympia Trust",
-   "detail_bullets": [
-    "Annual administration fee becomes $180 from Jan 1 2027",
-    "Nothing to do",
-    "Subject 'Olympia Trust Company Fee Schedule Update – Effective January 1, 2027', sender myaccount@olympiatrust.com."
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsXAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q25",
-   "section": "DATED",
-   "line": "**Music Festival** - 2027 syllabus out, signup Jan 10 (carried).",
-   "name": "Music Festival",
-   "detail_bullets": [
-    "Subject '2027 Syllabus', sender GP Rotary Music Festival. Syllabus is out.",
-    "Registration opens Jan 10, 2027: date from the 2026-11-29 brief, not reconfirmed today.",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: 2027 Syllabus",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q26",
-   "section": "DATED",
-   "line": "**Z Health** - follow-up Thu Feb 18, 10:30am.",
-   "name": "Z Health",
-   "detail_bullets": [
-    "Subject 'Thanks for Booking', sender Z Health & Longevity (Jane).",
-    "Follow-up Thu Feb 18 2027, 10:30am MDT",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: Thanks for Booking",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q27",
-   "section": "DATED",
-   "line": "**FedEx** - autopay card 3270 expired, update it.",
-   "name": "FedEx",
-   "detail_bullets": [
-    "NEW Nov 30: card ending 3270 on FedEx Billing Online Autopay expired 09-26",
-    "Log in to update it",
-    "Sender donotreply@fedex.com, subject 'Your payment method has expired'."
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAusDguJAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "do it"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q28",
-   "section": "DATED",
-   "line": "**Amazon Developer** - verify identity or no uploads (carried, unconfirmed).",
-   "name": "Amazon Developer",
-   "detail_bullets": [
-    "Amazon Developer: identity verification (admin@kasa.ca), or no uploads. Carried from a previous brief, not reconfirmed today."
-   ],
-   "source": "carried",
-   "ref": null,
-   "draft_id": null,
-   "suggested_actions": [
-    "do it"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q29",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**Generations Dental** - new, confirm your dental appointment.",
-   "name": "Generations Dental",
-   "detail_bullets": [
-    "Subject 'Response Required - Dental Appointment Confirmation', sender Generations Dental.",
-    "NEW: asks you to confirm a dental appointment",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: Response Required - Dental Appointment Confirmation",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q30",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**NCSA** - Max recruiting, webinar tonight 7pm CT.",
-   "name": "NCSA",
-   "detail_bullets": [
-    "Subject 'NCSA recruiting/webinars (8)', sender NCSA.",
-    "College recruiting for Max; leadership webinar tonight Nov 30, 7pm CT",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: NCSA recruiting/webinars (8)",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q31",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**Firebase** - 52 WeStretch test builds, 4 new today.",
-   "name": "Firebase",
-   "detail_bullets": [
-    "Subject 'WeStretch 8.1.41 / 8.1.43 / 8.2.0 for iOS is ready to test (52)', sender Firebase App Distribution.",
-    "WeStretch test builds 21147-21202, Nov 24-30; 4 new today (21199-21202)",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: WeStretch 8.1.41 / 8.1.43 / 8.2.0 for iOS is ready to test (52)",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q32",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**Data Studio** - WeStretch analytics, Nov 25-30.",
-   "name": "Data Studio",
-   "detail_bullets": [
-    "Subject 'WeStretch - Web and App - Nov 25-30 (6)', sender Data Studio.",
-    "Scheduled WeStretch analytics",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: WeStretch - Web and App - Nov 25-30 (6)",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q33",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**data.ai** - Google Play reports, Nov 21-25.",
-   "name": "data.ai",
-   "detail_bullets": [
-    "Subject 'Your Daily Report for Google Play: Nov 21-25 (5)', sender data.ai.",
-    "WeStretch Google Play reports",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: Your Daily Report for Google Play: Nov 21-25 (5)",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q34",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**LinkedIn** - Patrick Tuttle connect, Vik Khanna message.",
-   "name": "LinkedIn",
-   "detail_bullets": [
-    "Subject 'I want to connect / Vik Khanna sent you a message (2)', sender LinkedIn.",
-    "Patrick Tuttle (CPA, MNP) connection request; message from Vik Khanna",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: I want to connect / Vik Khanna sent you a message (2)",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q35",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**Stonebuilt Homes** - weekly build project update.",
-   "name": "Stonebuilt Homes",
-   "detail_bullets": [
-    "Subject 'Weekly Project Summary', sender Stonebuilt Homes (CoConstruct).",
-    "Build project update",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: Weekly Project Summary",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q36",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**Ahrefs** - site health 98, 13 errors.",
-   "name": "Ahrefs",
-   "detail_bullets": [
-    "Subject '(Westretch) Orphan page: 5 URLs', sender Ahrefs.",
-    "Site health 98 (-2), 13 errors, 73 warnings",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: (Westretch) Orphan page: 5 URLs",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q37",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**Loom** - Sprint Review Nov 26 did not record.",
-   "name": "Loom",
-   "detail_bullets": [
-    "Subject 'Your meeting did not record (2)', sender Loom.",
-    "Sprint Review Nov 26 not recorded; Holiday Hypno Friends not admitted",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: Your meeting did not record (2)",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q38",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**Asana** - check out the trailers in Taylor.",
-   "name": "Asana",
-   "detail_bullets": [
-    "Subject 'Friday - tasks due soon: 1', sender Asana.",
-    "Check out the trailers in Taylor",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: Friday - tasks due soon: 1",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q39",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**GPCSD** - school newsletter, Nov 30-Dec 4.",
-   "name": "GPCSD",
-   "detail_bullets": [
-    "Subject 'November 27, 2026 Newsletter', sender GPCSD.",
-    "School newsletter for Nov 30-Dec 4",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: November 27, 2026 Newsletter",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q40",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**St. Joe's grad** - silent auction still needs items.",
-   "name": "St. Joe's grad",
-   "detail_bullets": [
-    "Subject 'Annual Grad Fashion Show', sender Monique Ostare (St. Joe's).",
-    "Silent auction still needs items",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: Annual Grad Fashion Show",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q41",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**MMHA Practice Rooms** - hypnosis practice, week of Nov 30.",
-   "name": "MMHA Practice Rooms",
-   "detail_bullets": [
-    "Subject 'Practice Schedule for week of Nov 30', sender MMHA Practice Rooms.",
-    "Hypnosis practice schedule this week",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: Practice Schedule for week of Nov 30",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q42",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**Mike Mandel Hypnosis** - two course emails.",
-   "name": "Mike Mandel Hypnosis",
-   "detail_bullets": [
-    "Subject 'Open Mike / Tomorrow: AI is the freelancer (2)', sender Mike Mandel Hypnosis.",
-    "Hypnosis course emails",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: Open Mike / Tomorrow: AI is the freelancer (2)",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q43",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**City of GP** - Cedar Point, 108 St lanes, signals.",
-   "name": "City of GP",
-   "detail_bullets": [
-    "Subject 'City of GP notices (3)', sender City of Grande Prairie.",
-    "Cedar Point statement; 108 St lane closures; signal repairs",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: City of GP notices (3)",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q44",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**Aeroplan** - terms and conditions update.",
-   "name": "Aeroplan",
-   "detail_bullets": [
-    "Subject 'Updates to Aeroplan program general Terms and Conditions', sender Aeroplan.",
-    "Account terms notice",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: Updates to Aeroplan program general Terms and Conditions",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q45",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**HookFlare** - free REEL pack, likely signed up.",
-   "name": "HookFlare",
-   "detail_bullets": [
-    "Subject 'Your free REEL pack', sender Ivy with HookFlare.",
-    "Likely a freebie you signed up for (AI Creator Academy)",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: Your free REEL pack",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q46",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**Alberta Prosperity** - AGM notice, maybe a member.",
-   "name": "Alberta Prosperity",
-   "detail_bullets": [
-    "Subject 'AGM weekend: let's show up together', sender Alberta Prosperity Project.",
-    "AGM notice; possibly a membership",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: AGM weekend: let's show up together",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q47",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**Fisher Investments** - Nov 26 closure, past.",
-   "name": "Fisher Investments",
-   "detail_bullets": [
-    "Subject 'Fisher Investments – Market and Office Closure', sender Nick Gates.",
-    "From your advisor; Nov 26 closure, past",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: Fisher Investments – Market and Office Closure",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q48",
-   "section": "UNFILED, SHOULD BE INBOX",
-   "line": "**WestJet** - Nov 29 check-in notices, trip done.",
-   "name": "WestJet",
-   "detail_bullets": [
-    "Subject 'Time to check in / Get travel ready | FFKRDP (2)', sender WestJet.",
-    "Nov 29 trip confirmations, now past",
-    "Found in the Unsubscribe folder; belongs in the Inbox."
-   ],
-   "source": "email",
-   "ref": "subject: Time to check in / Get travel ready | FFKRDP (2)",
-   "draft_id": null,
-   "suggested_actions": [
-    "file to Inbox",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q49",
-   "section": "DELETED",
-   "line": "**Wacom**, Cyber Weekend sale.",
-   "name": "Wacom",
-   "detail_bullets": [
-    "Subject 'Amazing Wacom Cyber Weekend Deals Are Here'. Moved to Deleted Items from inbox."
-   ],
-   "source": "email",
-   "ref": "subject: Amazing Wacom Cyber Weekend Deals Are Here",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q50",
-   "section": "DELETED",
-   "line": "**Halara**, clothing sale promos (5).",
-   "name": "Halara",
-   "detail_bullets": [
-    "Subject 'Black Friday / Cyber Monday promos (5)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Black Friday / Cyber Monday promos (5)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q51",
-   "section": "DELETED",
-   "line": "**Monos**, luggage sale promos (5).",
-   "name": "Monos",
-   "detail_bullets": [
-    "Subject 'Luggage sale promos (5)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Luggage sale promos (5)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q52",
-   "section": "DELETED",
-   "line": "**Wayfair**, furniture sale promos (3).",
-   "name": "Wayfair",
-   "detail_bullets": [
-    "Subject 'Extended Black Friday / Bean Bags (3)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Extended Black Friday / Bean Bags (3)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q53",
-   "section": "DELETED",
-   "line": "**Cancer Lottery**, ticket promos, Nov 29 deadline passed (4).",
-   "name": "Cancer Lottery",
-   "detail_bullets": [
-    "Subject 'Win Daily Cash / $100,000 deadline / Week 4 winners (4)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Win Daily Cash / $100,000 deadline / Week 4 winners (4)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q54",
-   "section": "DELETED",
-   "line": "**Vessi**, Black Friday and Cyber Monday promos (2).",
-   "name": "Vessi",
-   "detail_bullets": [
-    "Subject 'Promos (2 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (2 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q55",
-   "section": "DELETED",
-   "line": "**Big Life Journal**, Black Friday and Cyber Monday promos (2).",
-   "name": "Big Life Journal",
-   "detail_bullets": [
-    "Subject 'Promos (2 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (2 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q56",
-   "section": "DELETED",
-   "line": "**Poppy & Peonies**, Black Friday and Cyber Monday promos (2).",
-   "name": "Poppy & Peonies",
-   "detail_bullets": [
-    "Subject 'Promos (2 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (2 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q57",
-   "section": "DELETED",
-   "line": "**Personal Creations**, Black Friday and Cyber Monday promos (2).",
-   "name": "Personal Creations",
-   "detail_bullets": [
-    "Subject 'Promos (2 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (2 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q58",
-   "section": "DELETED",
-   "line": "**Celeste D'or**, Black Friday and Cyber Monday promos (2).",
-   "name": "Celeste D'or",
-   "detail_bullets": [
-    "Subject 'Promos (2 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (2 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q59",
-   "section": "DELETED",
-   "line": "**Wander Prints**, Black Friday and Cyber Monday promos (2).",
-   "name": "Wander Prints",
-   "detail_bullets": [
-    "Subject 'Promos (2 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (2 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q60",
-   "section": "DELETED",
-   "line": "**BAGSMART**, Black Friday and Cyber Monday promos (2).",
-   "name": "BAGSMART",
-   "detail_bullets": [
-    "Subject 'Promos (2 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (2 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q61",
-   "section": "DELETED",
-   "line": "**Oakley**, Black Friday and Cyber Monday promos (2).",
-   "name": "Oakley",
-   "detail_bullets": [
-    "Subject 'Promos (2 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (2 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q62",
-   "section": "DELETED",
-   "line": "**Ancestry**, Black Friday and Cyber Monday promos (2).",
-   "name": "Ancestry",
-   "detail_bullets": [
-    "Subject 'Promos (2 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (2 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q63",
-   "section": "DELETED",
-   "line": "**Judge Anthony**, Black Friday and Cyber Monday promos (2).",
-   "name": "Judge Anthony",
-   "detail_bullets": [
-    "Subject 'Promos (2 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (2 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q64",
-   "section": "DELETED",
-   "line": "**Gate 1**, marketing or newsletter.",
-   "name": "Gate 1",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q65",
-   "section": "DELETED",
-   "line": "**Air Canada**, marketing or newsletter.",
-   "name": "Air Canada",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q66",
-   "section": "DELETED",
-   "line": "**Indyx**, marketing or newsletter.",
-   "name": "Indyx",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q67",
-   "section": "DELETED",
-   "line": "**GoDashed**, marketing or newsletter.",
-   "name": "GoDashed",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q68",
-   "section": "DELETED",
-   "line": "**Simone Grace Seol**, marketing or newsletter.",
-   "name": "Simone Grace Seol",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q69",
-   "section": "DELETED",
-   "line": "**Mabel's Labels**, marketing or newsletter.",
-   "name": "Mabel's Labels",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q70",
-   "section": "DELETED",
-   "line": "**JustFly**, marketing or newsletter.",
-   "name": "JustFly",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q71",
-   "section": "DELETED",
-   "line": "**Adam Cherrington**, marketing or newsletter.",
-   "name": "Adam Cherrington",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q72",
-   "section": "DELETED",
-   "line": "**Comfrt**, marketing or newsletter.",
-   "name": "Comfrt",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q73",
-   "section": "DELETED",
-   "line": "**Canadian Tire**, review request.",
-   "name": "Canadian Tire",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q74",
-   "section": "DELETED",
-   "line": "**Upwork**, freelancer review request.",
-   "name": "Upwork",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q75",
-   "section": "DELETED",
-   "line": "**HUDHomesUSA**, marketing or newsletter.",
-   "name": "HUDHomesUSA",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q76",
-   "section": "DELETED",
-   "line": "**Andy at Franc**, marketing or newsletter.",
-   "name": "Andy at Franc",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q77",
-   "section": "DELETED",
-   "line": "**Jumplete**, marketing or newsletter.",
-   "name": "Jumplete",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q78",
-   "section": "DELETED",
-   "line": "**Lazy Millionaire**, marketing or newsletter.",
-   "name": "Lazy Millionaire",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q79",
-   "section": "DELETED",
-   "line": "**Ashley**, marketing or newsletter.",
-   "name": "Ashley",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q80",
-   "section": "DELETED",
-   "line": "**Kiwi.com**, marketing or newsletter.",
-   "name": "Kiwi.com",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q81",
-   "section": "DELETED",
-   "line": "**Wrappiness**, marketing or newsletter.",
-   "name": "Wrappiness",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q82",
-   "section": "DELETED",
-   "line": "**HerPaperRoute**, marketing or newsletter.",
-   "name": "HerPaperRoute",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q83",
-   "section": "DELETED",
-   "line": "**Porter**, marketing or newsletter.",
-   "name": "Porter",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q84",
-   "section": "DELETED",
-   "line": "**Montessori Generation**, marketing or newsletter.",
-   "name": "Montessori Generation",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q85",
-   "section": "DELETED",
-   "line": "**ReservationDesk**, marketing or newsletter.",
-   "name": "ReservationDesk",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q86",
-   "section": "DELETED",
-   "line": "**Family Freezer**, marketing or newsletter.",
-   "name": "Family Freezer",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q87",
-   "section": "DELETED",
-   "line": "**M&M Food Market**, marketing or newsletter.",
-   "name": "M&M Food Market",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q88",
-   "section": "DELETED",
-   "line": "**MasterClass**, marketing or newsletter.",
-   "name": "MasterClass",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q89",
-   "section": "DELETED",
-   "line": "**Nowsite**, marketing or newsletter.",
-   "name": "Nowsite",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q90",
-   "section": "DELETED",
-   "line": "**Media Mister**, marketing or newsletter.",
-   "name": "Media Mister",
-   "detail_bullets": [
-    "Subject 'Promos (1 each)'. Moved to Deleted Items from unsubscribe."
-   ],
-   "source": "email",
-   "ref": "subject: Promos (1 each)",
-   "draft_id": null,
-   "suggested_actions": [
-    "restore"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q91",
-   "section": "TASKS",
-   "line": "**Asana** - 248 open, 32 today, 10 overdue.",
-   "name": "Asana",
-   "detail_bullets": [
-    "3 pages, 248 open tasks in My Tasks (100 + 100 + 48). Today has 32 tasks, Recently Assigned has 19."
-   ],
-   "source": "asana",
-   "ref": "https://app.asana.com/",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q92",
-   "section": "TASKS",
-   "line": "**Taylor trailers** - check them out, due tomorrow.",
-   "name": "Taylor trailers",
-   "detail_bullets": [
-    "Task 'Check out the trailers in Tayler' (Later section, not Today/Recently Assigned)",
-    "Due 2026-12-01, within 24 hours, still open"
-   ],
-   "source": "asana",
-   "ref": null,
-   "draft_id": null,
-   "suggested_actions": [
-    "done",
-    "reschedule"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q93",
-   "section": "TASKS",
-   "line": "**Max volleyball for college** - overdue 53 days.",
-   "name": "Max volleyball for college",
-   "detail_bullets": [
-    "Task 'Max over Volleyball for college', no project, due 2026-10-08.",
-    "Due 2026-10-08, 53 days overdue, still open"
-   ],
-   "source": "asana",
-   "ref": "https://app.asana.com/1/91554875201048/task/1218879841790679",
-   "draft_id": null,
-   "suggested_actions": [
-    "done",
-    "reschedule",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q94",
-   "section": "TASKS",
-   "line": "**Patterson stats** - overdue 46 days.",
-   "name": "Patterson stats",
-   "detail_bullets": [
-    "Task 'Our statistics are reporting from Patterson question validate is there Software', no project, due 2026-10-15.",
-    "Due 2026-10-15, 46 days overdue, still open"
-   ],
-   "source": "asana",
-   "ref": "https://app.asana.com/1/91554875201048/task/1211627350256661",
-   "draft_id": null,
-   "suggested_actions": [
-    "done",
-    "reschedule",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q95",
-   "section": "TASKS",
-   "line": "**Miro** - overdue 37 days.",
-   "name": "Miro",
-   "detail_bullets": [
-    "Task 'Miro Subscription Monthly Cancel?', no project, due 2026-10-24.",
-    "Due 2026-10-24, 37 days overdue, still open"
-   ],
-   "source": "asana",
-   "ref": "https://app.asana.com/1/91554875201048/task/1218846445081485",
-   "draft_id": null,
-   "suggested_actions": [
-    "done",
-    "reschedule",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q96",
-   "section": "TASKS",
-   "line": "**Grandma's sump** - overdue 34 days.",
-   "name": "Grandma's sump",
-   "detail_bullets": [
-    "Task 'have to fix grandmas sump.', no project, due 2026-10-27.",
-    "Due 2026-10-27, 34 days overdue, still open"
-   ],
-   "source": "asana",
-   "ref": "https://app.asana.com/1/91554875201048/task/1219003576215793",
-   "draft_id": null,
-   "suggested_actions": [
-    "done",
-    "reschedule",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q97",
-   "section": "TASKS",
-   "line": "**Boisson Dental** - overdue 34 days.",
-   "name": "Boisson Dental",
-   "detail_bullets": [
-    "Task 'Dentist Boisson Dental EMS airflow handpiece', no project, due 2026-10-27.",
-    "Due 2026-10-27, 34 days overdue, still open"
-   ],
-   "source": "asana",
-   "ref": "https://app.asana.com/1/91554875201048/task/1219270423695493",
-   "draft_id": null,
-   "suggested_actions": [
-    "done",
-    "reschedule",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q98",
-   "section": "TASKS",
-   "line": "**William Pernal** - overdue 34 days.",
-   "name": "William Pernal",
-   "detail_bullets": [
-    "Task 'William Pernal', no project, due 2026-10-27.",
-    "Due 2026-10-27, 34 days overdue, still open"
-   ],
-   "source": "asana",
-   "ref": "https://app.asana.com/1/91554875201048/task/1214141598792073",
-   "draft_id": null,
-   "suggested_actions": [
-    "done",
-    "reschedule",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q99",
-   "section": "TASKS",
-   "line": "**Mike clearmotive** - overdue 32 days.",
-   "name": "Mike clearmotive",
-   "detail_bullets": [
-    "Task '🖻Mike clearmotive summary', no project, due 2026-10-29.",
-    "Due 2026-10-29, 32 days overdue, still open"
-   ],
-   "source": "asana",
-   "ref": "https://app.asana.com/1/91554875201048/task/1217952912911792",
-   "draft_id": null,
-   "suggested_actions": [
-    "done",
-    "reschedule",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q100",
-   "section": "TASKS",
-   "line": "**Paragon Ultra** - overdue 27 days.",
-   "name": "Paragon Ultra",
-   "detail_bullets": [
-    "Task 'Paragon Ultra Start taking Oct 23', no project, due 2026-11-03.",
-    "Due 2026-11-03, 27 days overdue, still open"
-   ],
-   "source": "asana",
-   "ref": "https://app.asana.com/1/91554875201048/task/1219270423695498",
-   "draft_id": null,
-   "suggested_actions": [
-    "done",
-    "reschedule",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q101",
-   "section": "TASKS",
-   "line": "**Baby gifts** - overdue 19 days.",
-   "name": "Baby gifts",
-   "detail_bullets": [
-    "Task 'order baby gifts', no project, due 2026-11-11.",
-    "Due 2026-11-11, 19 days overdue, still open"
-   ],
-   "source": "asana",
-   "ref": "https://app.asana.com/1/91554875201048/task/1219546642084584",
-   "draft_id": null,
-   "suggested_actions": [
-    "done",
-    "reschedule",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q102",
-   "section": "TASKS",
-   "line": "**Brendon's referral** - overdue 12 days.",
-   "name": "Brendon's referral",
-   "detail_bullets": [
-    "Task 'Brendon's refereal to re email and see if we can set up a zoom call', no project, due 2026-11-18.",
-    "Due 2026-11-18, 12 days overdue, still open"
-   ],
-   "source": "asana",
-   "ref": "https://app.asana.com/1/91554875201048/task/1209476480709770",
-   "draft_id": null,
-   "suggested_actions": [
-    "done",
-    "reschedule",
-    "delete"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q103",
-   "section": "TASKS",
-   "line": "**Jira** - Sprint 210 ends Dec 10, 4 of 5 done.",
-   "name": "Jira",
-   "detail_bullets": [
-    "Active sprint: Sprint 210 (WEMVP), ends 2026-12-10.",
-    "Assigned 5: WEMVP-12091 Update the Facebook CTA and add UTM to all links to the Website (Visual Review, Medium); WEMVP-12134 Display icon for Chair poses, WEMVP-12120 Animations top bottom containers, WEMVP-12098 Submenus, WEMVP-12085 Confirm we found 8% CR landing page from before (all Done)."
-   ],
-   "source": "jira",
-   "ref": "Sprint 210",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q104",
-   "section": "TASKS",
-   "line": "**WEMVP-12091** - Facebook CTA and UTMs, in Visual Review.",
-   "name": "WEMVP-12091",
-   "detail_bullets": [
-    "Update the Facebook CTA and add UTM to all links to the Website. WeStretch App, status Visual Review, priority Medium, no due date.",
-    "https://webananas.atlassian.net/browse/WEMVP-12091"
-   ],
-   "source": "jira",
-   "ref": "WEMVP-12091",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q105",
-   "section": "FYI",
-   "line": "**Hubstaff** - Melanie at 96-99% activity, 4 alerts.",
-   "name": "Hubstaff",
-   "detail_bullets": [
-    "Subject 'Suspiciously high activity (4)', sender no-reply@hubstaff.com.",
-    "Nov 29, four hourly alerts (3-4pm, 4-5pm, 8-9pm, 10-11pm CST)",
-    "Melanie Leemans (Brisbane) at 96-99% activity",
-    "FYI, your call whether to look into it",
-    "Refs: usDguKAAA=, ur72ZOAAA=, ur72ZNAAA=, ur4V8OAAA="
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAusDguKAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q106",
-   "section": "FYI",
-   "line": "**RBC** - card below $100 available credit.",
-   "name": "RBC",
-   "detail_bullets": [
-    "Subject 'Approaching Credit Limit'.",
-    "Nov 27: available credit on an RBC card is below your $100 alert level",
-    "Card and balance not read"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WanAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q107",
-   "section": "FYI",
-   "line": "**Teams** - Leanne, doors swing and hit people.",
-   "name": "Teams",
-   "detail_bullets": [
-    "Subject 'Teams messages (8)'.",
-    "Leanne (Nov 27): doors swing past the closing point and hit people",
-    "ParkPMG: south and north stairwells cleared, doors secured",
-    "Debbie Allard: '4th floor'",
-    "Rest are lunch / on-my-way / receipt chat notices"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WbBAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q108",
-   "section": "FYI",
-   "line": "**Network Solutions** - westretch.ca renewed, $23.09.",
-   "name": "Network Solutions",
-   "detail_bullets": [
-    "NEW Nov 30: order 1937859024, account 119659340",
-    "Renewed the WESTRETCH.CA domain for 1 year, expires 12/15/2027",
-    "$21.99 + $1.10 tax = $23.09",
-    "Nothing to do"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAusDguMAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q109",
-   "section": "FYI",
-   "line": "**Figma** - renewal paid Nov 29.",
-   "name": "Figma",
-   "detail_bullets": [
-    "Figma subscription renewal paid Nov 29",
-    "Nothing to do"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSsAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q110",
-   "section": "FYI",
-   "line": "**Atlassian** - 2 invoices paid, admin access notice.",
-   "name": "Atlassian",
-   "detail_bullets": [
-    "Payment processed for invoice IN-009-538-183 (Nov 29)",
-    "Payment processed for invoice IN-009-517-133 (Nov 29, kasa management ltd)",
-    "Notice: organization admin access is now assigned directly",
-    "Invoice PDFs not opened",
-    "Refs: ur72ZMAAA=, uqomSkAAA=, uqomSqAAA="
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAur72ZMAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q111",
-   "section": "FYI",
-   "line": "**AppStance** - Apple Ads $165.64 CAD last week.",
-   "name": "AppStance",
-   "detail_bullets": [
-    "Weekly Nov 23-29: spend 165.64 CAD",
-    "Nov 29: 26.25 CAD, 1 install",
-    "Nov 28: 35.51 CAD, 1 install",
-    "Nov 27: 16.12 CAD, 0 installs",
-    "Nov 26: 4.88 CAD, 0 installs",
-    "Nov 25: 20.92 CAD, 1 install"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAusDguOAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q112",
-   "section": "FYI",
-   "line": "**Sabrina** - Hudl provincials pass, amount not read.",
-   "name": "Sabrina",
-   "detail_bullets": [
-    "Sabrina forwarded her Hudl in-person tournament pass (bought Nov 26)",
-    "Amount not read"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9Wa7AAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q113",
-   "section": "FYI",
-   "line": "**Kelly at TD** - $1,496.48 paid, room for Xmas hotel.",
-   "name": "Kelly at TD",
-   "detail_bullets": [
-    "Nov 27, to Kevin: $1,496.48 paid for vacation in 2026",
-    "There is room to reimburse the hotel over Christmas",
-    "Payment will be processed (timing tied to the holidays)",
-    "Follows your Nov 23 email saying pre-paying is OK"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WaeAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q114",
-   "section": "FYI",
-   "line": "**Payworks** - pay statement, paid Nov 30.",
-   "name": "Payworks",
-   "detail_bullets": [
-    "Customer A04308, pay period 22, payment date Nov 30"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSXAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q115",
-   "section": "FYI",
-   "line": "**Buildium** - daily task summaries, nothing due.",
-   "name": "Buildium",
-   "detail_bullets": [
-    "Buildium daily task summaries (11/30 and 11/28)",
-    "No upcoming tasks",
-    "Recently updated: check janitor supplies (Mondays), check fridge bowl"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAusDguPAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q116",
-   "section": "FYI",
-   "line": "**Rhonda Side** - Taylor new site, Nordic, PPMG invite.",
-   "name": "Rhonda Side",
-   "detail_bullets": [
-    "Taylor new look: staging site taylorestates.wjstage.net; she'll do digital sign, entrance sign and wayfinding next for phase 4",
-    "Nordic: attachment only, not opened",
-    "PPMG: Teams meeting invite (ID 246 526 719 531 027 9)"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsNAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q117",
-   "section": "FYI",
-   "line": "**Kevin** - forwarded Nordic Court note.",
-   "name": "Kevin",
-   "detail_bullets": [
-    "Kevin forwarded Rhonda's Nov 20 Nordic Court note; attachment not opened"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0nTAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q118",
-   "section": "FYI",
-   "line": "**Kari** - Linda $100 win, already sent Nov 25.",
-   "name": "Kari",
-   "detail_bullets": [
-    "Josee asked for this to be sent from your email",
-    "Done already: Sent Items shows you sent it to Linda on Nov 25"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0n7AAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q119",
-   "section": "FYI",
-   "line": "**Boys' Choir** - weekly update, practice videos, schedule.",
-   "name": "Boys' Choir",
-   "detail_bullets": [
-    "Nov 28 choir update (PDF attached)",
-    "Gloria practice videos for the dads",
-    "Nov 25 homework",
-    "Nov 30-Dec 12 schedule; Crystal is away Nov 29-Dec 3",
-    "Nov 24 travel meeting reminder (past)"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSdAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q120",
-   "section": "FYI",
-   "line": "**Anna Bublyk** - accepted weekly Wednesday Zoom.",
-   "name": "Anna Bublyk",
-   "detail_bullets": [
-    "Anna accepted the weekly Wednesday Zoom, 14:45-15:45 CET"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomScAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q121",
-   "section": "FYI",
-   "line": "**Atlas Project** - Derek's checklist, training Feb 4-7.",
-   "name": "Atlas Project",
-   "detail_bullets": [
-    "Addressed to Derek (willsey@icloud.com)",
-    "Atlas Explore-19 Training, Feb 4-7 2027: pre-training checklist to complete"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSgAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q122",
-   "section": "FYI",
-   "line": "**WestJet** - Nov 29 boarding passes, trip done.",
-   "name": "WestJet",
-   "detail_bullets": [
-    "Nov 29 flights, now past: WS 3525 YMM-YYC 11:30 and WS 3621 YYC-YQU 14:10"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSiAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q123",
-   "section": "FYI",
-   "line": "**Loom** - Nov 27 standup recap, 8 min.",
-   "name": "Loom",
-   "detail_bullets": [
-    "Nov 27 standup, 8 min: download optimization, release readiness, widget, routine updates, GetReadyProgressBar"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WadAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q124",
-   "section": "FYI",
-   "line": "**Servall** - alarm tests Nov 27, all reset.",
-   "name": "Servall",
-   "detail_bullets": [
-    "214 Place and Nordic Court weekly tests, Nov 27, each alarmed and reset"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WajAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q125",
-   "section": "FYI",
-   "line": "**Park phishing reports** - Nov 26, no bad URLs.",
-   "name": "Park phishing reports",
-   "detail_bullets": [
-    "Nov 26 Microsoft phishing reports: contact form via parkproperty.wjstage.net, sentinelmfg.org, thegardenflame.com",
-    "No questionable URLs listed"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsbAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q126",
-   "section": "FYI",
-   "line": "**UniUni** - two packages delivered Nov 26.",
-   "name": "UniUni",
-   "detail_bullets": [
-    "Two packages delivered Nov 26"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsZAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q127",
-   "section": "FYI",
-   "line": "**Tim Hortons** - 4 receipts, Nov 27-29.",
-   "name": "Tim Hortons",
-   "detail_bullets": [
-    "Nov 29 $3.45; Nov 28 $9.60; Nov 27 $4.29 and $0.00 (rewards)"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSpAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q128",
-   "section": "FYI",
-   "line": "**Adobe** - team invites not accepted yet.",
-   "name": "Adobe",
-   "detail_bullets": [
-    "Some Adobe team invites haven't been accepted"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9Wa-AAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q129",
-   "section": "FYI",
-   "line": "**Skool** - AI Creator Academy posts and digest.",
-   "name": "Skool",
-   "detail_bullets": [
-    "Ivy Caldwell posts and weekly digest; 'something's coming Monday'"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSnAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q130",
-   "section": "FYI",
-   "line": "**Google Alert** - weekly digests, map results only.",
-   "name": "Google Alert",
-   "detail_bullets": [
-    "Map-coordinate results only"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WbDAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q131",
-   "section": "FYI",
-   "line": "**Yahoo DMARC** - 2 routine reports.",
-   "name": "Yahoo DMARC",
-   "detail_bullets": [
-    "Yahoo aggregate reports for kasa.ca, attachments not opened"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSYAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q132",
-   "section": "FYI",
-   "line": "**Data Studio** - Nov 20 report, PDF not opened.",
-   "name": "Data Studio",
-   "detail_bullets": [
-    "Scheduled analytics report, PDF not opened"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAo_feDyAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q133",
-   "section": "FYI",
-   "line": "**Daily Brief** - your own, Nov 25-29.",
-   "name": "Daily Brief",
-   "detail_bullets": [
-    "Briefs for Nov 25, 26, 27, 28, 29"
-   ],
-   "source": "email",
-   "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSmAAA=",
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q134",
-   "section": "CHECKED, NOTHING",
-   "line": "**Jira mentions** - 0 new.",
-   "name": "Jira mentions",
-   "detail_bullets": [
-    "new_mentions: [], mentions_found_count: 0, mentions_excluded_replied_count: 0",
-    "Mentions are best-effort (text-match heuristic, capped at 7 days, excludes threads you've already commented on), not guaranteed complete or precise."
-   ],
-   "source": "jira",
-   "ref": null,
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q135",
-   "section": "CHECKED, NOTHING",
-   "line": "**Reply drafts** - none possible, all need your call.",
-   "name": "Reply drafts",
-   "detail_bullets": [
-    "None were created. Every thread waiting on Karen needs a decision or a fact only she has. None of those threads had an existing draft (Drafts holds 4 older, unrelated items)."
-   ],
-   "source": "email",
-   "ref": null,
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q136",
-   "section": "CHECKED, NOTHING",
-   "line": "**Kari rollup** - sent, no new activity.",
-   "name": "Kari rollup",
-   "detail_bullets": [
-    "Sent to kari@kasa.ca at 11:04:30 UTC, saying there was no new activity since Nov 29, 11:05 UTC. All 89 items from yesterday's inbox snapshot are still in the Inbox. Read-back from Sent Items shows real HTML."
-   ],
-   "source": "email",
-   "ref": null,
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "q137",
-   "section": "CHECKED, NOTHING",
-   "line": "**Mailbox counts** - Inbox 107, Unsubscribe 165, 65 deleted.",
-   "name": "Mailbox counts",
-   "detail_bullets": [
-    "Inbox had 107 messages: 106 listed (7 waiting on Karen, 99 other), 1 moved to Deleted. Unsubscribe had 165: 101 left in place, 64 moved to Deleted. 65 moved to Deleted in total, all recoverable."
-   ],
-   "source": "email",
-   "ref": null,
-   "draft_id": null,
-   "suggested_actions": [
-    "acknowledge"
-   ],
-   "status": "open"
-  }
- ]
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T05:14:00-06:00",
+  "items": [
+    {
+      "id": "q1",
+      "section": "COULDN'T CHECK",
+      "line": "**Yesterday's brief** - Dec 1 run stopped early, nothing sent.",
+      "name": "Yesterday's brief",
+      "detail_bullets": [
+        "RUN-FAILED.txt: The run exited cleanly but never wrote 2026-12-01-full.md, so the brief was not composed or sent (2026-12-01 05:07).",
+        "last-run.log shows the run ended while still waiting on email triage. Dec 1's mail is covered in today's scan."
+      ],
+      "source": "run",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q2",
+      "section": "COULDN'T CHECK",
+      "line": "**Attachments** - none opened, incl. Pattison sizing PDF.",
+      "name": "Attachments",
+      "detail_bullets": [
+        "Attachments: none opened (Pattison sizing PDF, Rhonda's Nordic attachments, choir PDFs and schedule, Taylor Estates drafts, DMARC reports, Data Studio PDF)."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q3",
+      "section": "COULDN'T CHECK",
+      "line": "**Unsubscribe** - 201 sorted from previews, no bodies read.",
+      "name": "Unsubscribe",
+      "detail_bullets": [
+        "Unsubscribe folder: all 201 messages were classified from search previews only; no message bodies were read."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q4",
+      "section": "COULDN'T CHECK",
+      "line": "**Kari rollup** - says 9 Teams notices, was really 8.",
+      "name": "Kari rollup",
+      "detail_bullets": [
+        "Kari rollup miscount: the 'Teams chat notices' line says 9 emails but there were 8. The filed total of 77 is correct. Sent Dec 2, 11:08 UTC; read-back from Sent Items shows real HTML, no visible tags.",
+        "Kari rollup covers Nov 30 to Dec 2. The Dec 1 brief failed (RUN-FAILED.txt) and never sent a rollup or updated kari-activity-summary.json."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q5",
+      "section": "COULDN'T CHECK",
+      "line": "**Deleted by you** - 7 items, a best guess.",
+      "name": "Deleted by you",
+      "detail_bullets": [
+        "'Deleted by Karen' is a best guess. The Dec 1 run did not finish and left no record of anything it deleted, so the 7 items in Deleted Items (6 AppStance summaries, TeamLinkt registration) are assumed to be Karen's own deletes."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q6",
+      "section": "COULDN'T CHECK",
+      "line": "**Asana** - comments, priority and exact total not checked.",
+      "name": "Asana",
+      "detail_bullets": [
+        "Comment/activity-staleness check not run: per-task stories were not fetched, so the 'no activity for several days' flag was not evaluated.",
+        "Priority field: not requested and not present in the returned fields, so the priority flag was not evaluated.",
+        "Asana section names came back as 'Recently assigned' (lowercase a) and 'Today'; matched case-insensitively to the spec's 'Recently Assigned'.",
+        "open_task_total (My Tasks, incomplete, all sections): roughly 250 across three pages (exact tally not verified)"
+      ],
+      "source": "asana",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q7",
+      "section": "DECIDE",
+      "line": "**Dayna at Pattison** - talking points for Tyler, since Nov 24.",
+      "name": "Dayna at Pattison",
+      "detail_bullets": [
+        "Needs your talking points for Tyler's hot sheet. Sent Nov 24. The sizing PDF is attached and was not opened. Josee is also on the email.",
+        "Sender: Dayna Venditello <Dayna.Venditello@pattisonmedia.com>, subject 'Responsive Sizing'. No draft created."
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0nsAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "reply",
+        "draft",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q8",
+      "section": "DECIDE",
+      "line": "**Beverly McCool** - did GPCSD file its defence? She can check.",
+      "name": "Beverly McCool",
+      "detail_bullets": [
+        "Only you know this. She asks if you checked whether GPCSD filed a statement of defence to the counterclaim (due 20 days from end of Aug). If you haven't, she will look it up and send you a copy. Sent Nov 26.",
+        "Sender: Beverly McCool <mccool.beverly@gmail.com>, subject 'Re: GPCSD - Board, Foundation and mudslinging'. No draft created."
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsWAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "reply",
+        "draft",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q9",
+      "section": "DECIDE",
+      "line": "**Michelle Boisvert** - no litigation news. Follow up or rest.",
+      "name": "Michelle Boisvert",
+      "detail_bullets": [
+        "Your call: follow up or let it rest. On Nov 20 the board chair said there are no recent litigation updates and she hopes it resolves quickly. Jessie Shirley is cc'd.",
+        "Sender: Michelle Boisvert <MichelleBoisvert@gpcsd.ca>, subject 'RE: Request for Immediate Board Action'. No draft created."
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAulppA-AAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "reply",
+        "draft",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q10",
+      "section": "DECIDE",
+      "line": "**St. Joseph** - Dry Grad volunteers, June 3 2027. Your call.",
+      "name": "St. Joseph",
+      "detail_bullets": [
+        "Your call on volunteering. Dry Grad for the class of 2027 is June 3, 2027, 6:30-10:00 PM, and they need 5-7 parent volunteers. Sent Nov 23.",
+        "Sender: St. Joseph (ErinEngelbert@gpcsd.ca), subject 'Call to Action'. No draft created."
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0nJAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "yes",
+        "no",
+        "draft"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q11",
+      "section": "DECIDE",
+      "line": "**Boys' Choir** - fill in the travel survey, trip not confirmed.",
+      "name": "Boys' Choir",
+      "detail_bullets": [
+        "Nov 28: information from the choir travel meeting",
+        "The trip is only proposed, not guaranteed",
+        "Review the PDFs and fill in the travel survey (answer through the survey, not by email)",
+        "PDFs not opened",
+        "Sender: Crystal Ibach <logistics@gpboyschoir.org>, subject 'Travel Meeting Info'."
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSeAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "done",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q12",
+      "section": "DATED",
+      "line": "**Claude sign-in** - can end any day to Dec 4. Re-login (carried).",
+      "name": "Claude sign-in",
+      "detail_bullets": [
+        "Claude sign-in: Dec 1 last-run.log warned this sign-in can end any time up to 2026-12-04. Run 'claude auth login' or 'claude setup-token' before then, or the brief will silently fail.",
+        "Carried from a previous brief, not reconfirmed today."
+      ],
+      "source": "run",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "done"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q13",
+      "section": "DATED",
+      "line": "**Rob Neil** - Thu Dec 3, 9am, 214 Place, with Kevin.",
+      "name": "Rob Neil",
+      "detail_bullets": [
+        "Nov 10: Christina Mizera sent the policy review of all your insurance (the kids' SunLife info was slow to arrive)",
+        "Nov 13: Rob asked to meet Nov 26 or 27; Kevin said you might be in Fort McMurray and suggested the week after",
+        "Nov 27: Rob asked Kevin for a time this week",
+        "Dec 1: Kevin offered Thursday before 10 or after 1, or anytime Friday",
+        "Rob proposed 9 am Thursday and asked about the overhead door",
+        "Kevin confirmed: 214 Place, 9 am Thursday Dec 3",
+        "Rob replied 'See you Thursday' (that reply is already in Archive)",
+        "Nothing to reply to. Be at 214 Place at 9 am Thu Dec 3",
+        "Refs: up9WakAAA= (Rob, Nov 27), us5PYzAAA= (Kevin, Dec 1)",
+        "Subject 'RE: Policy Summary - Kevin & Karen Willsey'."
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAus5PYzAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q14",
+      "section": "DATED",
+      "line": "**Chamber AGM** - Thu Dec 3, doors 5pm, Holiday Inn.",
+      "name": "Chamber AGM",
+      "detail_bullets": [
+        "Subject 'AGM, survey, webinar (3)', sender GP Chamber of Commerce.",
+        "AGM and Awards Thu Dec 3, doors 5 PM, Holiday Inn; member survey with a $250 prize; workforce retention webinar",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: AGM / survey / webinar (GP Chamber, Unsubscribe folder)",
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q15",
+      "section": "DATED",
+      "line": "**Volleyball farewell** - Fri Dec 4, 6:30pm. RSVP on the sheet.",
+      "name": "Volleyball farewell",
+      "detail_bullets": [
+        "NEW Dec 1: Senior Boys Volleyball farewell, Fri Dec 4, 6:30-8:30 pm",
+        "Potluck meal plus a players vs parents and coaches scrimmage",
+        "RSVP on the potluck signup spreadsheet (Google Sheets link in the email): number attending, including your player, and what you'll bring",
+        "Allergies: one player has a nut allergy, another is dairy- and gluten-free. Bring an ingredient list",
+        "RSVP is on the spreadsheet, not by email",
+        "Sender: Derek Logan <DerekLogan@gpcsd.ca>, subject 'Farewell Potluck Party/Scrimmage - SJCHS Sr. Boys Volleyball'."
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAus5PY4AAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "done",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q16",
+      "section": "DATED",
+      "line": "**Secret Santa** - gift exchange around Dec 5.",
+      "name": "Secret Santa",
+      "detail_bullets": [
+        "Subject 'Gift exchange in 10 days', sender Drawnames.",
+        "Secret Santa around Dec 5",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: gift exchange (Drawnames, Unsubscribe folder)",
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q17",
+      "section": "DATED",
+      "line": "**Claude Dispatch** - retires Dec 7, save memory and chats.",
+      "name": "Claude Dispatch",
+      "detail_bullets": [
+        "Subject 'Dispatch retiring', sender Claude Team.",
+        "Dispatch retires from Dec 7; save your memory and chats before then",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: Dispatch retiring (Claude Team, Unsubscribe folder)",
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q18",
+      "section": "DATED",
+      "line": "**XGameDev INV-025** - 5,712 AUD due Mon Dec 7 (carried, unconfirmed).",
+      "name": "XGameDev INV-025",
+      "detail_bullets": [
+        "Nov 30: 5,712 AUD, due Dec 7 2026",
+        "For We Bananas Software Inc",
+        "40 x MJL-WeStretch App Development: 1,836 AUD",
+        "40 x JJL-WeStretch App Development: 3,876 AUD",
+        "Sender: XGameDev Pty Ltd via Wise <noreply@wise.com>, subject 'Invoice INV-025'.",
+        "Carried from a previous brief, not reconfirmed today. The email has left the Inbox, so the ref below is from Nov 30 and may be stale."
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAusDguNAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "done"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q19",
+      "section": "DATED",
+      "line": "**Propertyware** - two-step sign-in starts Dec 7.",
+      "name": "Propertyware",
+      "detail_bullets": [
+        "Subject 'Your Propertyware account is getting stronger security', sender Propertyware.",
+        "MFA turns on Dec 7 and can't be turned off",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: Your Propertyware account is getting stronger security",
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q20",
+      "section": "DATED",
+      "line": "**XGameDev INV-024** - was due Nov 30, check it's paid (carried).",
+      "name": "XGameDev INV-024",
+      "detail_bullets": [
+        "XGameDev via Wise INV-024: 5,712 AUD due Nov 30 (40 x MJL-WeStretch App Development at 1,836 AUD).",
+        "Carried from a previous brief, not reconfirmed today. Its due date has passed; kept so an unpaid invoice is not dropped silently."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "done"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q21",
+      "section": "DATED",
+      "line": "**FedEx** - autopay card 3270 expired, update it (carried).",
+      "name": "FedEx",
+      "detail_bullets": [
+        "Nov 30: card ending 3270 on FedEx Billing Online Autopay expired 09-26",
+        "Log in to update it",
+        "Sender donotreply@fedex.com, subject 'Your payment method has expired'.",
+        "Carried from a previous brief, not reconfirmed today."
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAusDguJAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "done"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q22",
+      "section": "DATED",
+      "line": "**Upwork** - update Visa 8282 by Dec 27 (carried, unconfirmed).",
+      "name": "Upwork",
+      "detail_bullets": [
+        "Upwork: Visa 8282 expiring, update by Dec 27.",
+        "Carried from a previous brief, not reconfirmed today."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "done"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q23",
+      "section": "DATED",
+      "line": "**Olympia Trust** - fee goes to $180 Jan 1, nothing to do (carried).",
+      "name": "Olympia Trust",
+      "detail_bullets": [
+        "Annual administration fee becomes $180 from Jan 1 2027",
+        "Nothing to do",
+        "Carried from a previous brief, not reconfirmed today."
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsXAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q24",
+      "section": "DATED",
+      "line": "**GP Acupuncture** - new booking Tue Jan 5, 4pm. Intake forms.",
+      "name": "GP Acupuncture",
+      "detail_bullets": [
+        "Subject 'Bookings and account (4)', sender GP Acupuncture and Chiropractic.",
+        "NEW booking Tue Jan 5, 2027, 4:00pm with Dr. Crystal Su; intake forms to fill in; Dec 1 visit moved to 4:30pm; Nov 25 sign-in alert",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: bookings (GP Acupuncture, Unsubscribe folder)",
+      "draft_id": null,
+      "suggested_actions": [
+        "done"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q25",
+      "section": "DATED",
+      "line": "**Music Festival** - 2027 syllabus out, signup Jan 10 (carried).",
+      "name": "Music Festival",
+      "detail_bullets": [
+        "Subject '2027 Syllabus', sender GP Rotary Music Festival. Syllabus is out.",
+        "Registration opens Jan 10, 2027: date from an earlier brief, not reconfirmed today.",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: 2027 Syllabus",
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q26",
+      "section": "DATED",
+      "line": "**Z Health** - follow-up Thu Feb 18, 10:30am.",
+      "name": "Z Health",
+      "detail_bullets": [
+        "Subject 'Thanks for Booking', sender Z Health & Longevity.",
+        "Functional medicine follow-up Thu Feb 18, 2027, 10:30am",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: Thanks for Booking",
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q27",
+      "section": "DATED",
+      "line": "**Amazon Developer** - verify identity or no uploads (carried).",
+      "name": "Amazon Developer",
+      "detail_bullets": [
+        "Amazon Developer: identity verification (admin@kasa.ca), or no uploads.",
+        "Carried from a previous brief, not reconfirmed today."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "done"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q28",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**Generations Dental** - Dec 1 confirm passed, new booking email.",
+      "name": "Generations Dental",
+      "detail_bullets": [
+        "Subject 'Dental appointment (2)'.",
+        "Confirmation request for Tue Dec 1, 12:30pm (Nov 29), plus a booking email Dec 2. A booking for Mar 3, 2027, 10:00am is already in Archive",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: Dental appointment (2)",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q29",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**Firebase** - 74 WeStretch test builds, Nov 24-Dec 2.",
+      "name": "Firebase",
+      "detail_bullets": [
+        "Subject 'WeStretch 8.1.41 / 8.1.43 / 8.2.0 for iOS is ready to test (74)'.",
+        "WeStretch test builds 21147-21226, Nov 24-Dec 2",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: WeStretch 8.1.41 / 8.1.43 / 8.2.0 for iOS is ready to test (74)",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q30",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**Data Studio** - 8 daily WeStretch reports, Nov 24-Dec 1.",
+      "name": "Data Studio",
+      "detail_bullets": [
+        "Subject 'WeStretch - Web and App (8)'.",
+        "Daily WeStretch reports, Nov 24-Dec 1",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: WeStretch - Web and App (8)",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q31",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**Ahrefs** - site health 98, 13 errors, 2 slow pages.",
+      "name": "Ahrefs",
+      "detail_bullets": [
+        "Subject 'westretch.ca reports (4)'.",
+        "19 new / 12 lost backlinks; 30 new keywords; 2 slow pages; 5 orphan pages, health 98, 13 errors",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: westretch.ca reports (4)",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q32",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**NCSA** - Max recruiting workshops, 9 emails.",
+      "name": "NCSA",
+      "detail_bullets": [
+        "Subject 'Recruiting workshops (9)'.",
+        "Recruiting for Max, incl. scholarship workshop and Nov 30 leadership webinar (past)",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: Recruiting workshops (9)",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q33",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**Loom** - 3 meetings did not record.",
+      "name": "Loom",
+      "detail_bullets": [
+        "Subject 'Meeting did not record (3)'.",
+        "'Jacques, Mels, Jack & Karen' (Nov 30), Sprint Review (Nov 26), Holiday Hypno Friends (Nov 26)",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: Meeting did not record (3)",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q34",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**Hubstaff** - 79:33 hrs, 32 unusual-activity flags.",
+      "name": "Hubstaff",
+      "detail_bullets": [
+        "Subject 'Weekly summary (2)'.",
+        "WeStretch Software, Nov 23-29: 79:33 hrs, 74% activity, 32 unusual-activity flags",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: Weekly summary (2)",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q35",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**WeStretch Team** - 12 Days of Stretchmas, Dec 7-18.",
+      "name": "WeStretch Team",
+      "detail_bullets": [
+        "Subject '12 Days of Stretchmas / FREE PRO access (2)'.",
+        "Your own challenge, Dec 7-18",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: 12 Days of Stretchmas / FREE PRO access (2)",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q36",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**Stonebuilt Homes** - build update, some items need attention.",
+      "name": "Stonebuilt Homes",
+      "detail_bullets": [
+        "Subject 'Weekly Project Summary'.",
+        "Home build: last milestone Second Stage Exterior; some items need attention",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: Weekly Project Summary",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q37",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**GPCSD** - newsletter Nov 30-Dec 4, auction ask.",
+      "name": "GPCSD",
+      "detail_bullets": [
+        "Subject 'Newsletter + Grad Fashion Show (2)'.",
+        "School newsletter for Nov 30-Dec 4; silent auction donation ask",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: Newsletter + Grad Fashion Show (2)",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q38",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**MMHA** - practice rooms, Wed 3pm ET session.",
+      "name": "MMHA",
+      "detail_bullets": [
+        "Subject 'Open Mike, Practice Rooms, free AI lesson (3)'.",
+        "Practice schedule for the week of Nov 30, incl. a Wed 3 PM ET session",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: Open Mike, Practice Rooms, free AI lesson (3)",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q39",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**LinkedIn** - Vik Khanna message, Patrick Tuttle connect.",
+      "name": "LinkedIn",
+      "detail_bullets": [
+        "Subject 'Message + connection request (2)'.",
+        "Message from Vik Khanna; connection request from Patrick Tuttle, CPA, MNP",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: Message + connection request (2)",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q40",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**Splitwise** - November balance.",
+      "name": "Splitwise",
+      "detail_bullets": [
+        "Subject 'November balance'.",
+        "Account balance",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: November balance",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q41",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**Amii** - Dec 4 AI seminar cancelled.",
+      "name": "Amii",
+      "detail_bullets": [
+        "Subject 'No AI seminar Dec 4'.",
+        "Event cancelled",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: No AI seminar Dec 4",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q42",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**Alberta Prosperity** - AGM weekend check-in, unclear.",
+      "name": "Alberta Prosperity",
+      "detail_bullets": [
+        "Subject 'AGM weekend check-in'.",
+        "Unclear; you may be registered",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: AGM weekend check-in",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q43",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**ATCOenergy** - $50 rebate claim, unclear.",
+      "name": "ATCOenergy",
+      "detail_bullets": [
+        "Subject 'Have you claimed your $50 rebate?'.",
+        "Unclear; possible utility account",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: Have you claimed your $50 rebate?",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q44",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**lululemon Prairie Mall** - store visit survey.",
+      "name": "lululemon Prairie Mall",
+      "detail_bullets": [
+        "Subject 'Tell us how we did!'.",
+        "Unclear; survey after a real store visit",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: Tell us how we did!",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q45",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**Asana Community** - year-end post, unclear.",
+      "name": "Asana Community",
+      "detail_bullets": [
+        "Subject 'Year-end community post'.",
+        "Unclear; tied to a tool you use",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: Year-end community post",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q46",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**Ivey Intouch** - December alumni newsletter.",
+      "name": "Ivey Intouch",
+      "detail_bullets": [
+        "Subject 'December alumni newsletter'.",
+        "Unclear; alumni mail",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: December alumni newsletter",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q47",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**WestJet** - Nov 29 trip check-in, now past.",
+      "name": "WestJet",
+      "detail_bullets": [
+        "Subject 'Check-in / travel ready, FFKRDP (2)'.",
+        "Nov 29 trip, now past",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: Check-in / travel ready, FFKRDP (2)",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q48",
+      "section": "UNFILED, SHOULD BE INBOX",
+      "line": "**Fisher Investments** - Nick Gates, Nov 26 closure, past.",
+      "name": "Fisher Investments",
+      "detail_bullets": [
+        "Subject 'Market and Office Closure'.",
+        "Note from your advisor; Nov 26 closure, past",
+        "Found in the Unsubscribe folder; belongs in the Inbox."
+      ],
+      "source": "email",
+      "ref": "subject: Market and Office Closure",
+      "draft_id": null,
+      "suggested_actions": [
+        "move to inbox",
+        "delete",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q49",
+      "section": "DELETED",
+      "line": "**Edison Thomas**, cold pitch to build a mobile app.",
+      "name": "Edison Thomas",
+      "detail_bullets": [
+        "1 message(s), from inbox.",
+        "Moved to Deleted, recoverable."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q50",
+      "section": "DELETED",
+      "line": "**Montessori Generation**, marketing newsletter.",
+      "name": "Montessori Generation",
+      "detail_bullets": [
+        "1 message(s), from inbox.",
+        "Moved to Deleted, recoverable."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q51",
+      "section": "DELETED",
+      "line": "**Wayfair**, up to 80% off, Cyber Monday promos (3).",
+      "name": "Wayfair",
+      "detail_bullets": [
+        "3 message(s), from unsubscribe.",
+        "Moved to Deleted, recoverable."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q52",
+      "section": "DELETED",
+      "line": "**Halara**, clothing sale promos (3).",
+      "name": "Halara",
+      "detail_bullets": [
+        "3 message(s), from unsubscribe.",
+        "Moved to Deleted, recoverable."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q53",
+      "section": "DELETED",
+      "line": "**The Family Freezer**, sale and recipe promos (3).",
+      "name": "The Family Freezer",
+      "detail_bullets": [
+        "3 message(s), from unsubscribe.",
+        "Moved to Deleted, recoverable."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q54",
+      "section": "DELETED",
+      "line": "**Vessi**, flash sale (2).",
+      "name": "Vessi",
+      "detail_bullets": [
+        "2 message(s), from unsubscribe.",
+        "Moved to Deleted, recoverable."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q55",
+      "section": "DELETED",
+      "line": "**Mabel's Labels**, 30% off (2).",
+      "name": "Mabel's Labels",
+      "detail_bullets": [
+        "2 message(s), from unsubscribe.",
+        "Moved to Deleted, recoverable."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q56",
+      "section": "DELETED",
+      "line": "**Big Life Journal**, sale promos (2).",
+      "name": "Big Life Journal",
+      "detail_bullets": [
+        "2 message(s), from unsubscribe.",
+        "Moved to Deleted, recoverable."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q57",
+      "section": "DELETED",
+      "line": "**Nowsite**, Upline affiliate pitches (2).",
+      "name": "Nowsite",
+      "detail_bullets": [
+        "2 message(s), from unsubscribe.",
+        "Moved to Deleted, recoverable."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q58",
+      "section": "DELETED",
+      "line": "**LinkedIn**, profile views and reaction digests (3).",
+      "name": "LinkedIn",
+      "detail_bullets": [
+        "3 message(s), from unsubscribe.",
+        "Moved to Deleted, recoverable."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q59",
+      "section": "DELETED",
+      "line": "**WestJet**, Travel Tuesday code and promo (2).",
+      "name": "WestJet",
+      "detail_bullets": [
+        "2 message(s), from unsubscribe.",
+        "Moved to Deleted, recoverable."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q60",
+      "section": "DELETED",
+      "line": "**Storybird Ads**, Substack ads newsletter (2).",
+      "name": "Storybird Ads",
+      "detail_bullets": [
+        "2 message(s), from unsubscribe.",
+        "Moved to Deleted, recoverable."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q61",
+      "section": "DELETED",
+      "line": "**43 other senders**, promos, newsletters, Giving Tuesday asks.",
+      "name": "43 other senders",
+      "detail_bullets": [
+        "Retail promos, newsletters, webinar pitches, Giving Tuesday appeals (43 messages, one per sender).",
+        "Senders: Simone Grace Seol, Andy at Franc, Ancestry, Poppy & Peonies, JustFly, Alberta Cancer Foundation, Scene+, The Boring Marketer, Rambox, Pro Coro Canada, Captivating Aesthetics, HexClad, Google Cloud (Next '27), Miswak Co, Ticketmaster, Air Canada, Uproot Food Store, Find Me Gluten Free, lululemon marketing, HUDHomesUSA, Shop app, Gate 1 Travel, Monos, Rakuten, Figma product news, Kolbe Corp, IHG One Rewards, Lazy Millionaire, Wander Prints, Porter Airlines, Alex Hormozi, Seedradar, Anton Shulke, Montessori Generation, Optimity, Hammacher Schlemmer, Philip J. Currie Dinosaur Museum, MNP webinar, Oakley, Honeylove, Native Advertising Institute, Aurora Eye Care, Josh Linkner",
+        "From unsubscribe. Moved to Deleted, recoverable."
+      ],
+      "source": "email",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q62",
+      "section": "TASKS",
+      "line": "**Asana** - about 250 open, 11 overdue, 32 in Today.",
+      "name": "Asana",
+      "detail_bullets": [
+        "open_task_total: roughly 250 across three pages (exact tally not verified).",
+        "11 overdue by due date (all 11 are in urgent_flags; counts agree).",
+        "Today section: 32 tasks; Recently assigned: 20 tasks. Full lists in the full-detail file."
+      ],
+      "source": "asana",
+      "ref": null,
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q63",
+      "section": "TASKS",
+      "line": "**Trailers in Taylor** - due Dec 1, 1 day overdue.",
+      "name": "Trailers in Taylor",
+      "detail_bullets": [
+        "Due 2026-12-01, one day past due, no completion recorded"
+      ],
+      "source": "asana",
+      "ref": "https://app.asana.com/1/91554875201048/task/1220912460402439",
+      "draft_id": null,
+      "suggested_actions": [
+        "done",
+        "reschedule",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q64",
+      "section": "TASKS",
+      "line": "**Max volleyball for college** - overdue 8 weeks.",
+      "name": "Max volleyball for college",
+      "detail_bullets": [
+        "Due 2026-10-08, about 8 weeks past due (Today section)"
+      ],
+      "source": "asana",
+      "ref": "https://app.asana.com/1/91554875201048/task/1218879841790679",
+      "draft_id": null,
+      "suggested_actions": [
+        "done",
+        "reschedule",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q65",
+      "section": "TASKS",
+      "line": "**Patterson stats** - validate the software, overdue 7 weeks.",
+      "name": "Patterson stats",
+      "detail_bullets": [
+        "Due 2026-10-15, about 7 weeks past due (Today section)"
+      ],
+      "source": "asana",
+      "ref": "https://app.asana.com/1/91554875201048/task/1211627350256661",
+      "draft_id": null,
+      "suggested_actions": [
+        "done",
+        "reschedule",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q66",
+      "section": "TASKS",
+      "line": "**Miro subscription** - cancel?, overdue 5 weeks.",
+      "name": "Miro subscription",
+      "detail_bullets": [
+        "Due 2026-10-24, about 5 weeks past due"
+      ],
+      "source": "asana",
+      "ref": "https://app.asana.com/1/91554875201048/task/1218846445081485",
+      "draft_id": null,
+      "suggested_actions": [
+        "done",
+        "reschedule",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q67",
+      "section": "TASKS",
+      "line": "**Grandma's sump** - fix it, overdue 5 weeks.",
+      "name": "Grandma's sump",
+      "detail_bullets": [
+        "Due 2026-10-27, about 5 weeks past due"
+      ],
+      "source": "asana",
+      "ref": "https://app.asana.com/1/91554875201048/task/1219003576215793",
+      "draft_id": null,
+      "suggested_actions": [
+        "done",
+        "reschedule",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q68",
+      "section": "TASKS",
+      "line": "**Boisson Dental** - EMS airflow handpiece, overdue 5 weeks.",
+      "name": "Boisson Dental",
+      "detail_bullets": [
+        "Due 2026-10-27, about 5 weeks past due"
+      ],
+      "source": "asana",
+      "ref": "https://app.asana.com/1/91554875201048/task/1219270423695493",
+      "draft_id": null,
+      "suggested_actions": [
+        "done",
+        "reschedule",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q69",
+      "section": "TASKS",
+      "line": "**William Pernal** - overdue 5 weeks.",
+      "name": "William Pernal",
+      "detail_bullets": [
+        "Due 2026-10-27, about 5 weeks past due"
+      ],
+      "source": "asana",
+      "ref": "https://app.asana.com/1/91554875201048/task/1214141598792073",
+      "draft_id": null,
+      "suggested_actions": [
+        "done",
+        "reschedule",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q70",
+      "section": "TASKS",
+      "line": "**Mike clearmotive summary** - overdue 5 weeks.",
+      "name": "Mike clearmotive summary",
+      "detail_bullets": [
+        "Due 2026-10-29, about 5 weeks past due"
+      ],
+      "source": "asana",
+      "ref": "https://app.asana.com/1/91554875201048/task/1217952912911792",
+      "draft_id": null,
+      "suggested_actions": [
+        "done",
+        "reschedule",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q71",
+      "section": "TASKS",
+      "line": "**Paragon Ultra** - start taking, overdue 4 weeks.",
+      "name": "Paragon Ultra",
+      "detail_bullets": [
+        "Due 2026-11-03, about 4 weeks past due"
+      ],
+      "source": "asana",
+      "ref": "https://app.asana.com/1/91554875201048/task/1219270423695498",
+      "draft_id": null,
+      "suggested_actions": [
+        "done",
+        "reschedule",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q72",
+      "section": "TASKS",
+      "line": "**Order baby gifts** - overdue 3 weeks.",
+      "name": "Order baby gifts",
+      "detail_bullets": [
+        "Due 2026-11-11, about 3 weeks past due"
+      ],
+      "source": "asana",
+      "ref": "https://app.asana.com/1/91554875201048/task/1219546642084584",
+      "draft_id": null,
+      "suggested_actions": [
+        "done",
+        "reschedule",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q73",
+      "section": "TASKS",
+      "line": "**Brendon's referral** - re-email, set up Zoom, overdue 2 weeks.",
+      "name": "Brendon's referral",
+      "detail_bullets": [
+        "Due 2026-11-18, about 2 weeks past due"
+      ],
+      "source": "asana",
+      "ref": "https://app.asana.com/1/91554875201048/task/1209476480709770",
+      "draft_id": null,
+      "suggested_actions": [
+        "done",
+        "reschedule",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q74",
+      "section": "TASKS",
+      "line": "**Jira Sprint 210** - ends Dec 10, 4 of 6 done.",
+      "name": "Jira Sprint 210",
+      "detail_bullets": [
+        "WEMVP-12232 Update \"Routine Speed\" pop-up labels to match new Routine screen options: Visual Review, Medium (new since Nov 30)",
+        "WEMVP-12091 Update the Facebook CTA and add UTM to all links to the Website: Visual Review, Medium",
+        "WEMVP-12134 Display icon for Chair poses: Done",
+        "WEMVP-12120 Animations top bottom containers: Done",
+        "WEMVP-12098 Submenus: Done",
+        "WEMVP-12085 Confirm we found 8% CR landing page from before: Done"
+      ],
+      "source": "jira",
+      "ref": "WEMVP-12232",
+      "draft_id": null,
+      "suggested_actions": [
+        "acknowledge"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q75",
+      "section": "FYI",
+      "line": "**Taylor Estates** - year-end draft, $2.185M cash. Optional reply.",
+      "name": "Taylor Estates",
+      "detail_bullets": [
+        "Nov 25: Megan forwarded the draft year-end; taxes were paid 2 months after year end, based on the estimated T2",
+        "Nov 25: Kevin has no questions; he asked for an internal statement and the cash balance, since phase 4 starts in 2027",
+        "Nov 26: cash balance $2.185M as of Nov 25",
+        "A sale closes Nov 27, the 3rd sale in FY27",
+        "Bank reconciled to October; cost of sales on lots sold not booked yet. Megan will send internal statements after that",
+        "Nov 26: Kevin thanked Megan",
+        "Reply only if you have questions",
+        "Refs: uoR0oBAAA=, upR_pcAAA=, upTjsLAAA=, upTjsMAAA="
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsLAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q76",
+      "section": "FYI",
+      "line": "**Rhonda Side** - Taylor new look on staging site.",
+      "name": "Rhonda Side",
+      "detail_bullets": [
+        "Nov 26, to Kevin and you",
+        "Staging site: taylorestates.wjstage.net",
+        "Next for phase 4 she will do the digital sign, entrance sign and wayfinding"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsNAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q77",
+      "section": "FYI",
+      "line": "**Rhonda Side** - Nordic, attachment only, not opened.",
+      "name": "Rhonda Side",
+      "detail_bullets": [
+        "Nov 25, to you and Kevin",
+        "Only an attachment and a signature; attachment not opened"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0n6AAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q78",
+      "section": "FYI",
+      "line": "**Rhonda Side** - PPMG Teams invite, no date shown.",
+      "name": "Rhonda Side",
+      "detail_bullets": [
+        "Nov 25: Teams meeting invite",
+        "Meeting ID 246 526 719 531 027 9, passcode BQ7CL6F4",
+        "No date in the preview"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0n3AAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q79",
+      "section": "FYI",
+      "line": "**Kevin** - forwarded Rhonda's Nordic Court note.",
+      "name": "Kevin",
+      "detail_bullets": [
+        "Nov 24: Kevin forwarded Rhonda's Nov 20 Nordic Court note",
+        "Attachment not opened"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0nTAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q80",
+      "section": "FYI",
+      "line": "**Boys' Choir** - Gloria practice videos for dads.",
+      "name": "Boys' Choir",
+      "detail_bullets": [
+        "Nov 25: updated YouTube practice videos for the dads (and the MON, COM and VC groups) for Gloria Gloria",
+        "Separate links for Tenor 1 and Basses"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsCAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q81",
+      "section": "FYI",
+      "line": "**Boys' Choir** - Nov 30-Dec 12 schedule, Crystal away.",
+      "name": "Boys' Choir",
+      "detail_bullets": [
+        "Schedule for Nov 30-Dec 12 attached; she suggests printing or saving it",
+        "Crystal is away Nov 29-Dec 3 for surgery",
+        "Attachment not opened"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuoR0n9AAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q82",
+      "section": "FYI",
+      "line": "**PARK Maintenance** - stairwells cleared, doors secure.",
+      "name": "PARK Maintenance",
+      "detail_bullets": [
+        "NEW Dec 1, PARK Maintenance Teams chat",
+        "North and South tower stairwells cleared",
+        "Stairwell doors and exit doors secure"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAus5PY3AAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q83",
+      "section": "FYI",
+      "line": "**Buildium** - no tasks, a light bulb updated.",
+      "name": "Buildium",
+      "detail_bullets": [
+        "NEW: Buildium daily task summary",
+        "No upcoming tasks",
+        "Recently updated: replace a light bulb outside (the preview cuts off the rest)"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAutgkIjAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q84",
+      "section": "FYI",
+      "line": "**Loom** - Marija watched your X size video.",
+      "name": "Loom",
+      "detail_bullets": [
+        "NEW Dec 2: Marija watched your Loom 'Improve X Size and Alignment Feedback' for the first time"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAutgkIhAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q85",
+      "section": "FYI",
+      "line": "**Marija** - accepted the WS Daily Standup.",
+      "name": "Marija",
+      "detail_bullets": [
+        "NEW Dec 2: Marija accepted the WS Daily Standup",
+        "Every 2 weeks, Tuesday 15:45-16:00 CET, Zoom ID 87061345551"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAutgkIgAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q86",
+      "section": "FYI",
+      "line": "**AppStance** - Dec 1 spend 12.25 CAD, 1 install.",
+      "name": "AppStance",
+      "detail_bullets": [
+        "Dec 1: spend 12.25 CAD (down 52%)",
+        "1 install (no change)"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAutgkIfAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q87",
+      "section": "FYI",
+      "line": "**AWS** - statement, CAD $0.04, nothing to do.",
+      "name": "AWS",
+      "detail_bullets": [
+        "NEW Dec 2: AWS statement for the account ending 8401",
+        "Charge: CAD $0.04",
+        "Nothing to do"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAus5PY6AAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q88",
+      "section": "FYI",
+      "line": "**Google Analytics** - EU ad signals change from Feb 1.",
+      "name": "Google Analytics",
+      "detail_bullets": [
+        "NEW: from Feb 1, 2027, Google Ads can use IP addresses collected by your linked Google Analytics property, for ad personalization and measurement in the EEA, UK and Switzerland",
+        "FYI"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAus5PY5AAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q89",
+      "section": "FYI",
+      "line": "**Yahoo DMARC** - routine kasa.ca report.",
+      "name": "Yahoo DMARC",
+      "detail_bullets": [
+        "Yahoo aggregate DMARC report for kasa.ca",
+        "Attachment not opened"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAus5PY7AAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q90",
+      "section": "FYI",
+      "line": "**Skool** - Ivy's one-day offer, passed.",
+      "name": "Skool",
+      "detail_bullets": [
+        "Nov 30, one day only: join her $497 program and get HookFlare free",
+        "Offer has passed"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAusDgumAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q91",
+      "section": "FYI",
+      "line": "**Skool** - Ivy's 'more done this week' post.",
+      "name": "Skool",
+      "detail_bullets": [
+        "Ivy Caldwell's post: 'You got more done this week than you think'"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSnAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q92",
+      "section": "FYI",
+      "line": "**Skool** - Ivy's Black Friday teaser.",
+      "name": "Skool",
+      "detail_bullets": [
+        "Nov 27 Black Friday post teasing the Nov 30 offer"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WamAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q93",
+      "section": "FYI",
+      "line": "**Daily Brief** - your own, Nov 30.",
+      "name": "Daily Brief",
+      "detail_bullets": [
+        "Your own Nov 30 daily brief"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAusDguQAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q94",
+      "section": "FYI",
+      "line": "**Daily Brief** - your own, Nov 28.",
+      "name": "Daily Brief",
+      "detail_bullets": [
+        "Your own Nov 28 daily brief"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAuqomSbAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q95",
+      "section": "FYI",
+      "line": "**Daily Brief** - your own, Nov 27.",
+      "name": "Daily Brief",
+      "detail_bullets": [
+        "Your own Nov 27 daily brief"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAup9WaYAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q96",
+      "section": "FYI",
+      "line": "**Daily Brief** - your own, Nov 26.",
+      "name": "Daily Brief",
+      "detail_bullets": [
+        "Your own Nov 26 daily brief"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAupTjsIAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "q97",
+      "section": "FYI",
+      "line": "**Data Studio** - Nov 20 report, PDF not opened.",
+      "name": "Data Studio",
+      "detail_bullets": [
+        "Scheduled WeStretch web and app report",
+        "PDF attached, not opened"
+      ],
+      "source": "email",
+      "ref": "AAMkADJmMDk0OGNmLTA4OGItNGJmMy04YzQ5LWMyOWRmN2M3Y2RlNABGAAAAAABzMqhJq5guSKqETQGZ7cLGBwA4GEZ4wuTSTK2aQmrJgkxzAAAAAAENAAA4GEZ4wuTSTK2aQmrJgkxzAAo_feDyAAA=",
+      "draft_id": null,
+      "suggested_actions": [
+        "delete",
+        "file",
+        "skip"
+      ],
+      "status": "open"
+    }
+  ]
 }

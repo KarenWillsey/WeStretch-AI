@@ -439,3 +439,17 @@ check only catches a start with no finish, not a day with no start.
   of audio, 550,500 data-gathering tokens (triage 442,368, Asana 60,890,
   Jira 47,242 — triage cost roughly in line with recent runs despite no new
   reply drafts beyond one).
+
+## The 2026-12-01 run quit with email triage still running (2026-12-02)
+
+The Dec 1 05:00 run logged "still waiting on email triage" and then the CLI
+exited 0 at 05:07 with triage unfinished. No brief was sent. The artifact check
+caught it and wrote `RUN-FAILED.txt`, so the alert path worked. Cause not yet
+known: the BG wait ceiling is already 0, and Nov 30 ran the same way and
+finished. The one difference noted in the log is that triage launched its own
+helper agents that day.
+
+- **How to apply:** if it happens again, compare whether triage spawned nested
+  agents. The Dec 2 run finished normally; its triage step showed no nested agent calls. A catch-up run
+  must respect `kari-activity-summary.json` (Dec 1 never updated it, so the Dec 2
+  rollup covered Nov 30 to Dec 2). Tracked in `WORK-TRACKER.md`.

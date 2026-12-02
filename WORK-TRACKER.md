@@ -60,8 +60,10 @@ The challenge was set to start 2026-10-26. If it has run, most of this is pre-la
 
 ## Daily systems (CEO, `Set Up Daily Housekeeping`)
 
-Daily brief ran this morning (2026-11-19). Improvements still open:
+Daily brief ran this morning (2026-12-02). Improvements still open:
 
+- [ ] Karen: run `claude auth login` (or `claude setup-token`) before Dec 4, or the 5am brief stops. (2026-12-02)
+- [ ] The Dec 1 run exited at 05:07 while still waiting on email triage, so no brief was sent. Find out why the CLI quit with a subagent still running. (2026-12-02)
 - [ ] Work queue lacks real message ids for many items; Asana overdue work is not flagged at source; the Inbox read caps at 50; days with no run are not alerted (set the task to wake the PC). (2026-09-11 to 09-16)
 - [ ] Decide whether to pay for a natural audio voice after a week of use. (2026-09-12)
 - [ ] Image generation: an old note says no image tool was connected. Actor images were made in October, so likely resolved. Confirm and close. (2026-09-10)

@@ -1,9 +1,0 @@
-﻿The WeStretch daily brief did NOT complete.
-
-When:   2026-12-01 05:07
-Reason: The run exited cleanly but never wrote 2026-12-01-full.md, so the brief was not composed or sent.
-
-There is no brief in your inbox for this morning.
-Full detail: C:\Users\karen\Documents\WeStretch AI\WeStretch-AI\Team\CEO\In Progress\Set Up Daily Housekeeping\state\last-run.log
-
-This file deletes itself the next time the brief runs clean.
